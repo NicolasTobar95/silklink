@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Inicio sin grupos · móvil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button,input{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E; display: flex; flex-direction: column; gap: 16px; padding: 22px 16px 20px; box-sizing: border-box">
+  <div aria-hidden="true" style="position: absolute; right: -80px; top: -40px; width: 240px; height: 220px; border-radius: 52% 48% 44% 56% / 50% 58% 42% 50%; background: #FDF1CF"></div>
+
+  <div style="position: relative; display: flex; align-items: center; justify-content: space-between; padding: 0 6px">
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <h1 style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 34px; font-weight: 600; line-height: 1.05">Hola, <span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: #C8443F">Noa</span></h1>
+      <span style="font-size: 16px; font-weight: 600; color: #33497A">Arma tu primer espacio compartido.</span>
+    </div>
+    <svg width="96" height="68" viewBox="0 0 120 86" aria-label="Seda saludando">
+      <circle cx="26" cy="62" r="14" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <circle cx="46" cy="60" r="17" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <circle cx="68" cy="56" r="19" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <path d="M84 22 Q80 10 74 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+      <path d="M98 22 Q102 10 108 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="74" cy="8" r="4.5" fill="#F6A934"/><circle cx="108" cy="8" r="4.5" fill="#F6A934"/>
+      <circle cx="91" cy="42" r="23" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <ellipse cx="83" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/><ellipse cx="99" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/>
+      <circle cx="77" cy="49" r="4" fill="#F7A9B8"/><circle cx="105" cy="49" r="4" fill="#F7A9B8"/>
+      <path d="M86 50 Q91 55 96 50" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <section aria-labelledby="crear-m" style="position: relative; display: flex; flex-direction: column; gap: 14px; padding: 20px 18px; background: #F9D9E3; border-radius: 32px">
+    <h2 id="crear-m" style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 22px; font-weight: 600">Crear un grupo</h2>
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <label for="m-nombre" style="font-size: 15px; font-weight: 800">Nombre</label>
+      <input id="m-nombre" type="text" value="Noa &amp; Vera" style="height: 54px; padding: 0 18px; border: none; border-radius: 20px; background: #FFFFFF; font-size: 16px; font-weight: 600; color: #1E3A6E">
+    </div>
+    <fieldset style="margin: 0; padding: 0; border: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+      <legend style="font-size: 15px; font-weight: 800; margin-bottom: 6px">¿Para quiénes?</legend>
+      <label style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 0 0 3px #2F6BB5; cursor: pointer">
+        <span style="display: flex; align-items: center; gap: 8px; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600"><input type="radio" name="tipo-m" checked style="accent-color: #2F6BB5; width: 18px; height: 18px; margin: 0">Pareja</span>
+        <span style="font-size: 13px; font-weight: 600; color: #4A5F86">Solo ustedes dos</span>
+      </label>
+      <label style="display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: 20px; background: #FFFFFF; cursor: pointer">
+        <span style="display: flex; align-items: center; gap: 8px; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600"><input type="radio" name="tipo-m" style="accent-color: #2F6BB5; width: 18px; height: 18px; margin: 0">Grupo</span>
+        <span style="font-size: 13px; font-weight: 600; color: #4A5F86">Amigos o familia, hasta 20</span>
+      </label>
+    </fieldset>
+    <a href="MapaMovilB.dc.html" style="height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 28px; background: #F6A934; color: #1E3A6E; text-decoration: none; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; box-shadow: 0 10px 22px rgba(246,169,52,0.40)">Crear y obtener invitación</a>
+  </section>
+
+  <section aria-labelledby="codigo-m" style="position: relative; display: flex; flex-direction: column; gap: 12px; padding: 20px 18px; background: #FFFFFF; border-radius: 32px; box-shadow: 0 10px 26px rgba(30,58,110,0.08)">
+    <h2 id="codigo-m" style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 22px; font-weight: 600">Tengo un código</h2>
+    <label for="m-codigo" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Código de invitación</label>
+    <div style="display: flex; gap: 8px">
+      <input id="m-codigo" type="text" placeholder="K7MQ-3XPA" maxlength="9" autocapitalize="characters" style="flex-grow: 1; min-width: 0; height: 54px; padding: 0 16px; border: none; border-radius: 20px; background: #EAF2FC; font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 600; letter-spacing: 0.12em; color: #1E3A6E">
+      <button type="button" style="height: 54px; padding: 0 20px; border: none; border-radius: 27px; background: #2F6BB5; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; cursor: pointer">Unirme</button>
+    </div>
+    <span style="font-size: 14px; font-weight: 600; color: #4A5F86">Si te mandaron un link, ábrelo y entras directo.</span>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

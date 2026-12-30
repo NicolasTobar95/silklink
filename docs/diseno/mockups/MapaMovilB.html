@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Opción B · Mapa · móvil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E">
+
+  <main style="position: absolute; inset: 0; overflow: hidden">
+    <div aria-hidden="true" style="position: absolute; right: -80px; top: 70px; width: 270px; height: 240px; border-radius: 58% 42% 50% 50% / 48% 56% 44% 52%; background: #F9D9E3"></div>
+    <div aria-hidden="true" style="position: absolute; left: -100px; top: 360px; width: 290px; height: 270px; border-radius: 46% 54% 60% 40% / 52% 44% 56% 48%; background: #FDF1CF"></div>
+    <div aria-hidden="true" style="position: absolute; right: 20px; top: 520px; width: 150px; height: 150px; border-radius: 50%; background: #E2D6F2"></div>
+
+    <svg width="390" height="844" viewBox="0 0 390 844" style="position: absolute; left: 0; top: 0" aria-hidden="true">
+      <path d="{{threads}}" fill="none" stroke="#2F6BB5" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.5 9"/>
+    </svg>
+
+    <sc-for list="{{nodes}}" as="n" hint-placeholder-count="5">
+      <a href="RecuerdoMovilB.dc.html" aria-label="Abrir recuerdo: {{n.title}}" style="position: absolute; left: {{n.x}}px; top: {{n.y}}px; width: 128px; box-sizing: border-box; transform: rotate({{n.rot}}deg); display: flex; flex-direction: column; gap: 8px; padding: 8px 8px 12px; background: #FFFFFF; border-radius: 22px; box-shadow: 0 12px 28px rgba(30,58,110,0.12); text-decoration: none; color: #1E3A6E; outline: {{n.outline}}; outline-offset: 5px">
+        <svg width="112" height="88" viewBox="0 0 100 80" preserveAspectRatio="none" style="display: block; border-radius: 16px" aria-hidden="true">
+          <rect width="100" height="80" fill="{{n.bg}}"/>
+          <circle cx="72" cy="24" r="10" fill="{{n.sun}}"/>
+          <path d="M0 80 L0 54 Q28 34 54 50 T100 46 L100 80 Z" fill="{{n.hill}}"/>
+          <path d="M0 80 L0 66 Q42 52 100 64 L100 80 Z" fill="{{n.hill2}}"/>
+        </svg>
+        <div style="padding: 0 4px; display: flex; flex-direction: column; gap: 2px">
+          <span style="font-family: 'Fredoka', 'Nunito', sans-serif; font-size: 15px; font-weight: 600; line-height: 1.2">{{n.title}}</span>
+          <span style="font-size: 13px; font-weight: 600; color: #4A5F86">{{n.date}}</span>
+        </div>
+        <sc-if value="{{n.burst}}" hint-placeholder-val="{{false}}">
+          <svg width="34" height="34" viewBox="0 0 24 24" style="position: absolute; right: -12px; top: 64px" aria-hidden="true"><polygon points="{{burstPts}}" fill="#F6A934"/></svg>
+        </sc-if>
+        <sc-if value="{{n.dragged}}" hint-placeholder-val="{{false}}">
+          <span style="position: absolute; top: -14px; left: -6px; padding: 3px 10px; border-radius: 999px; background: #C8443F; color: #FFFFFF; font-size: 12px; font-weight: 800">Vera</span>
+        </sc-if>
+      </a>
+    </sc-for>
+  </main>
+
+  <header style="position: absolute; top: 14px; left: 14px; right: 14px; display: flex; align-items: center; justify-content: space-between">
+    <button type="button" aria-label="Cambiar de grupo" style="height: 54px; display: flex; align-items: center; gap: 10px; padding: 0 18px 0 7px; border: none; border-radius: 27px; background: #FFFFFF; color: #1E3A6E; box-shadow: 0 8px 22px rgba(30,58,110,0.10); cursor: pointer">
+      <div style="display: flex">
+        <div style="width: 38px; height: 38px; box-sizing: border-box; border-radius: 50%; background: #2F6BB5; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF">N</div>
+        <div style="width: 38px; height: 38px; box-sizing: border-box; border-radius: 50%; background: #C8443F; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF; margin-left: -12px">V</div>
+      </div>
+      <span style="font-family: 'Fredoka', 'Nunito', sans-serif; font-size: 18px; font-weight: 600">Noa &amp; Vera</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
+    <button type="button" aria-label="Buscar y filtrar recuerdos" style="width: 54px; height: 54px; border: none; border-radius: 27px; background: #FFFFFF; box-shadow: 0 8px 22px rgba(30,58,110,0.10); display: flex; align-items: center; justify-content: center; cursor: pointer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+    </button>
+  </header>
+
+  <div style="position: absolute; top: 82px; left: 14px; display: flex; align-items: center; gap: 8px; padding: 6px 14px 6px 6px; background: rgba(255,255,255,0.92); border-radius: 999px; font-size: 14px; font-weight: 700; white-space: nowrap">
+    <div style="width: 26px; height: 26px; border-radius: 50%; background: #C8443F; color: #FFFFFF; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center">V</div>
+    Vera está mirando
+  </div>
+
+  <div style="position: absolute; right: 14px; bottom: 112px; display: flex; align-items: flex-end; gap: 4px">
+    <div style="margin-bottom: 52px; padding: 10px 14px; background: #FFFFFF; border-radius: 20px 20px 4px 20px; box-shadow: 0 8px 22px rgba(30,58,110,0.10); font-family: 'Fredoka', sans-serif; font-size: 15px; font-weight: 500; white-space: nowrap">¿Qué vivieron hoy?</div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 0">
+      <svg width="78" height="56" viewBox="0 0 120 86" aria-label="Gusanito de seda">
+        <ellipse cx="26" cy="74" rx="5" ry="3" fill="#1E3A6E" opacity="0.25"/>
+        <ellipse cx="46" cy="76" rx="5" ry="3" fill="#1E3A6E" opacity="0.25"/>
+        <circle cx="26" cy="62" r="14" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <circle cx="46" cy="60" r="17" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <circle cx="68" cy="56" r="19" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <path d="M84 22 Q80 10 74 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+        <path d="M98 22 Q102 10 108 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="74" cy="8" r="4.5" fill="#F6A934"/>
+        <circle cx="108" cy="8" r="4.5" fill="#F6A934"/>
+        <circle cx="91" cy="42" r="23" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <ellipse cx="83" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/>
+        <ellipse cx="99" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/>
+        <circle cx="84" cy="38.5" r="1.1" fill="#FFFFFF"/>
+        <circle cx="100" cy="38.5" r="1.1" fill="#FFFFFF"/>
+        <circle cx="77" cy="49" r="4" fill="#F7A9B8"/>
+        <circle cx="105" cy="49" r="4" fill="#F7A9B8"/>
+        <path d="M86 50 Q91 55 96 50" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+      <button type="button" aria-label="Nuevo recuerdo" style="width: 64px; height: 64px; border: none; border-radius: 50%; background: #F6A934; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(246,169,52,0.45); cursor: pointer; margin-top: -6px">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <button type="button" style="position: absolute; left: 14px; bottom: 112px; height: 50px; padding: 0 18px; display: flex; align-items: center; gap: 8px; border: none; border-radius: 25px; background: #FFFFFF; box-shadow: 0 8px 22px rgba(30,58,110,0.10); color: #1E3A6E; font-size: 15px; font-weight: 700; cursor: pointer">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>
+    Lista
+  </button>
+
+  <nav aria-label="Secciones del grupo" style="position: absolute; left: 14px; right: 14px; bottom: 16px; height: 76px; box-sizing: border-box; padding: 8px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; background: #FFFFFF; border-radius: 38px; box-shadow: 0 12px 30px rgba(30,58,110,0.14)">
+    <sc-for list="{{nav}}" as="i" hint-placeholder-count="4">
+      <a href="{{i.href}}" aria-current="{{i.current}}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 30px; background: {{i.bg}}; text-decoration: none; color: #1E3A6E; font-size: 13px; font-weight: {{i.weight}}">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{i.stroke}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.icon}}"/></svg>
+        {{i.label}}
+      </a>
+    </sc-for>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var pts = [];
+    for (var i = 0; i < 20; i++) {
+      var rad = i % 2 === 0 ? 12 : 6.5, a = Math.PI * i / 10 - Math.PI / 2;
+      pts.push((12 + rad * Math.cos(a)).toFixed(2) + ',' + (12 + rad * Math.sin(a)).toFixed(2));
+    }
+    var nodes = [
+      { id: 'a', title: 'Nos conocimos', date: 'Marzo 2022', x: 26, y: 140, rot: -4, bg: '#F7C9B5', sun: '#FFF1C9', hill: '#EF8A7A', hill2: '#C8443F' },
+      { id: 'b', title: 'Picnic en el Forestal', date: 'Nov 2022', x: 228, y: 156, rot: 4, bg: '#CFEBDD', sun: '#FDF1CF', hill: '#6FC1A0', hill2: '#2A8C74' },
+      { id: 'c', title: 'Primer depto', date: '2023', x: 132, y: 330, rot: -2, bg: '#E2D6F2', sun: '#FFFFFF', hill: '#A88BD1', hill2: '#7B5EA7', burst: true },
+      { id: 'd', title: 'Viaje a Pucón', date: '14 feb 2024', x: 18, y: 500, rot: 3, bg: '#C9E3F7', sun: '#FDE7A8', hill: '#6FA8DC', hill2: '#2F6BB5', dragged: true },
+      { id: 'e', title: 'Noche de Superman', date: '12 jul 2025', x: 242, y: 420, rot: -4, bg: '#2F4C86', sun: '#F6A934', hill: '#4A6DB0', hill2: '#1E3A6E' }
+    ];
+    var pins = {};
+    nodes.forEach(function (n) {
+      n.outline = n.dragged ? '3px dashed #C8443F' : 'none';
+      n.dragged = !!n.dragged; n.burst = !!n.burst;
+      pins[n.id] = { x: n.x + 64, y: n.y + 66 };
+    });
+    var edges = [['a', 'b'], ['a', 'c'], ['c', 'd'], ['c', 'e'], ['b', 'e']];
+    var d = edges.map(function (e) {
+      var p = pins[e[0]], q = pins[e[1]];
+      var cx = (p.x + q.x) / 2 + 18, cy = (p.y + q.y) / 2 + 30;
+      return 'M' + p.x + ' ' + p.y + ' Q' + cx + ' ' + cy + ' ' + q.x + ' ' + q.y;
+    }).join(' ');
+    var icons = {
+      map: 'M7 6a2 2 0 1 1-4 0a2 2 0 1 1 4 0M20 5a2 2 0 1 1-4 0a2 2 0 1 1 4 0M14 18a2 2 0 1 1-4 0a2 2 0 1 1 4 0M6.8 6.7l3.9 9.5M16.6 6.5l-3.6 9.7M7 6l9-1',
+      cat: 'M6 3.5h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-12a2 2 0 0 1 2-2zM8 20.5h10a2 2 0 0 0 2-2V7',
+      plan: 'M6 5h12a2.5 2.5 0 0 1 2.5 2.5v10A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5v-10A2.5 2.5 0 0 1 6 5zM3.5 10h17M8 3v4M16 3v4',
+      more: 'M5 12h.01M12 12h.01M19 12h.01'
+    };
+    var nav = [['map', 'Mapa', 'MapaMovilB.dc.html'], ['cat', 'Catálogo', 'CatalogoMovilB.dc.html'], ['plan', 'Planes', 'PlanesMovilB.dc.html'], ['more', 'Más', 'MasMovilB.dc.html']].map(function (p) {
+      var on = p[0] === 'map';
+      return { label: p[1], href: p[2], icon: icons[p[0]], bg: on ? '#F9D9E3' : 'transparent', weight: on ? 800 : 600, stroke: on ? '#1E3A6E' : '#4A5F86', current: on ? 'page' : 'false' };
+    });
+    return { nodes: nodes, threads: d, burstPts: pts.join(' '), nav: nav };
+  }
+}
+</script>
+</body>
+</html>

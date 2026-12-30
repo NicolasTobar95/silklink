@@ -1,0 +1,14 @@
+{
+  // SPA: tipos del navegador, sin tipos de Workers
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "paths": { "@/*": ["./src/*"], "@shared/*": ["./shared/*"] }
+  },
+  "include": ["src", "shared"],
+  // El service worker tiene su propio tsconfig.sw.json (tipos de WebWorker)
+  "exclude": ["src/sw.ts"]
+}

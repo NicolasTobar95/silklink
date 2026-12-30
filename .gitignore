@@ -1,0 +1,16 @@
+# Secretos locales (nunca al repo)
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env*.local
+
+# Dependencias y builds
+node_modules/
+dist/
+
+# Estado local de Wrangler / Miniflare
+.wrangler/
+
+# Playwright
+test-results/
+playwright-report/

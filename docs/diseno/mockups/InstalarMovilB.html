@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Instalar en iPhone · móvil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E; display: flex; flex-direction: column; padding: 14px 16px 20px; box-sizing: border-box">
+  <div aria-hidden="true" style="position: absolute; right: -90px; top: 60px; width: 260px; height: 240px; border-radius: 50%; background: #D7F0E6"></div>
+  <a href="MasMovilB.dc.html" aria-label="Volver" style="position: relative; width: 52px; height: 52px; border-radius: 26px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(30,58,110,0.08)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+
+  <div style="position: relative; display: flex; align-items: flex-end; justify-content: space-between; margin-top: 18px; padding: 0 4px">
+    <h1 style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 32px; font-weight: 600; line-height: 1.05">Instala<br>SilkLink en tu <span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: #C8443F">iPhone</span></h1>
+    <svg width="96" height="68" viewBox="0 0 120 86" aria-hidden="true">
+      <circle cx="26" cy="62" r="14" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <circle cx="46" cy="60" r="17" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <circle cx="68" cy="56" r="19" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <path d="M84 22 Q80 10 74 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+      <path d="M98 22 Q102 10 108 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="74" cy="8" r="4.5" fill="#F6A934"/><circle cx="108" cy="8" r="4.5" fill="#F6A934"/>
+      <circle cx="91" cy="42" r="23" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <ellipse cx="83" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/><ellipse cx="99" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/>
+      <circle cx="77" cy="49" r="4" fill="#F7A9B8"/><circle cx="105" cy="49" r="4" fill="#F7A9B8"/>
+      <path d="M86 50 Q91 55 96 50" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <p style="position: relative; margin: 12px 4px 0; font-size: 16px; line-height: 1.5; font-weight: 600; color: #33497A">En iPhone, los recordatorios solo llegan si la app está en tu pantalla de inicio. Son tres pasos:</p>
+
+  <ol style="position: relative; list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
+    <sc-for list="{{steps}}" as="s" hint-placeholder-count="3">
+      <li style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; background: #FFFFFF; border-radius: 28px; box-shadow: 0 8px 20px rgba(30,58,110,0.06)">
+        <span style="width: 40px; height: 40px; flex-shrink: 0; border-radius: 50%; background: {{s.blob}}; font-family: 'Fredoka', sans-serif; font-size: 19px; font-weight: 600; display: flex; align-items: center; justify-content: center">{{s.n}}</span>
+        <span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1"><span style="font-size: 16px; font-weight: 800">{{s.title}}</span><span style="font-size: 14px; font-weight: 600; color: #4A5F86">{{s.hint}}</span></span>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2F6BB5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{s.icon}}"/></svg>
+      </li>
+    </sc-for>
+  </ol>
+
+  <div style="position: relative; margin-top: auto; display: flex; flex-direction: column; gap: 8px">
+    <span style="text-align: center; font-size: 14px; font-weight: 700; color: #4A5F86">Requiere iOS 16.4 o superior.</span>
+    <a href="MasMovilB.dc.html" style="height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 28px; background: #FFFFFF; color: #1E3A6E; text-decoration: none; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600">Ahora no</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var steps = [
+      { n: '1', title: 'Toca Compartir', hint: 'El cuadrado con la flecha, abajo en Safari', blob: '#DCEBFA', icon: 'M12 3.5v11M8 7.5l4-4 4 4M6 11H5a1.5 1.5 0 0 0-1.5 1.5v7A1.5 1.5 0 0 0 5 21h14a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 19 11h-1' },
+      { n: '2', title: 'Agregar a inicio', hint: 'Baja en el menú hasta encontrarlo', blob: '#F9D9E3', icon: 'M5.5 3.5h13a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2zM12 8v8M8 12h8' },
+      { n: '3', title: 'Ábrela desde el ícono', hint: 'Y activa las notificaciones en Mi cuenta', blob: '#FDF1CF', icon: 'M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2.2 2.2 0 0 0 4 0' }
+    ];
+    return { steps: steps };
+  }
+}
+</script>
+</body>
+</html>

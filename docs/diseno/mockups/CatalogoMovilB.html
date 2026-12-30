@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Opción B · Catálogo del grupo · móvil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E">
+
+  <div aria-hidden="true" style="position: absolute; right: -70px; top: -50px; width: 240px; height: 220px; border-radius: 52% 48% 44% 56% / 50% 58% 42% 50%; background: #FDF1CF"></div>
+
+  <header style="position: relative; display: flex; flex-direction: column; gap: 14px; padding: 14px 14px 0">
+    <button type="button" aria-label="Cambiar de grupo" style="align-self: flex-start; height: 54px; display: flex; align-items: center; gap: 10px; padding: 0 18px 0 7px; border: none; border-radius: 27px; background: #FFFFFF; color: #1E3A6E; box-shadow: 0 8px 22px rgba(30,58,110,0.10); cursor: pointer">
+      <div style="display: flex">
+        <div style="width: 38px; height: 38px; box-sizing: border-box; border-radius: 50%; background: #2F6BB5; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF">N</div>
+        <div style="width: 38px; height: 38px; box-sizing: border-box; border-radius: 50%; background: #C8443F; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF; margin-left: -12px">V</div>
+      </div>
+      <span style="font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600">Noa &amp; Vera</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </button>
+    <h1 style="margin: 0 4px; font-family: 'Fredoka', sans-serif; font-size: 30px; font-weight: 600; line-height: 1.1">Lo que queremos <span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: #C8443F">ver</span></h1>
+    <div role="tablist" aria-label="Tipo" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 5px; background: #FFFFFF; border-radius: 26px; box-shadow: 0 6px 18px rgba(30,58,110,0.06)">
+      <sc-for list="{{tabs}}" as="t" hint-placeholder-count="4">
+        <button type="button" role="tab" aria-selected="{{t.on}}" style="height: 42px; border: none; border-radius: 21px; background: {{t.bg}}; color: #1E3A6E; font-family: 'Fredoka', sans-serif; font-size: 15px; font-weight: {{t.weight}}; cursor: pointer">{{t.label}}</button>
+      </sc-for>
+    </div>
+  </header>
+
+  <div style="position: absolute; top: 200px; left: 0; right: 0; bottom: 108px; overflow: hidden; padding: 4px 14px 0; display: flex; flex-direction: column; gap: 12px; box-sizing: border-box">
+
+    <section aria-label="Viendo" style="display: flex; align-items: center; gap: 12px; padding: 14px 16px 14px 10px; background: #F9D9E3; border-radius: 28px">
+      <svg width="86" height="62" viewBox="0 0 120 86" aria-label="Gusanito de seda durmiendo" style="flex-shrink: 0">
+        <circle cx="26" cy="62" r="14" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <circle cx="46" cy="60" r="17" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <circle cx="68" cy="56" r="19" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <path d="M84 22 Q80 10 74 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+        <path d="M98 22 Q102 10 108 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="74" cy="8" r="4.5" fill="#F6A934"/>
+        <circle cx="108" cy="8" r="4.5" fill="#F6A934"/>
+        <circle cx="91" cy="42" r="23" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <path d="M80 41 Q83.5 44 87 41" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M95 41 Q98.5 44 102 41" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="77" cy="49" r="4" fill="#F7A9B8"/>
+        <circle cx="105" cy="49" r="4" fill="#F7A9B8"/>
+        <ellipse cx="91" cy="52" rx="2.6" ry="2" fill="#1E3A6E"/>
+      </svg>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span style="font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600">Nada en curso</span>
+        <span style="font-size: 14px; font-weight: 600; color: #33497A">¿Empezamos algo de la lista?</span>
+      </div>
+    </section>
+
+    <h2 style="margin: 6px 4px 0; font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 600">Pendientes <span style="font-family: 'Nunito', sans-serif; font-size: 15px; font-weight: 700; color: #4A5F86">2</span></h2>
+
+    <sc-for list="{{items}}" as="it" hint-placeholder-count="2">
+      <article style="display: flex; gap: 14px; padding: 10px; background: #FFFFFF; border-radius: 28px; box-shadow: 0 10px 26px rgba(30,58,110,0.08)">
+        <div style="width: 84px; height: 124px; flex-shrink: 0; border-radius: 20px; background: {{it.poster}}; color: {{it.ink}}; display: flex; align-items: flex-end; padding: 10px; box-sizing: border-box; font-family: 'Fredoka', sans-serif; font-size: 13px; font-weight: 600; line-height: 1.15">{{it.title}}</div>
+        <div style="display: flex; flex-direction: column; gap: 8px; flex-grow: 1; min-width: 0; padding: 4px 4px 4px 0">
+          <div style="display: flex; flex-direction: column; gap: 2px">
+            <a href="#" style="font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600; color: #1E3A6E; text-decoration: none">{{it.title}}</a>
+            <span style="font-size: 14px; font-weight: 600; color: #4A5F86">{{it.meta}}</span>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px">
+            <sc-for list="{{it.members}}" as="m" hint-placeholder-count="2">
+              <span aria-label="{{m.aria}}" style="height: 32px; padding: 0 10px 0 3px; display: flex; align-items: center; gap: 6px; border-radius: 16px; background: {{m.bg}}; font-size: 14px; font-weight: 800">
+                <span style="width: 26px; height: 26px; border-radius: 50%; background: {{m.color}}; color: #FFFFFF; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center">{{m.initial}}</span>
+                <sc-if value="{{m.has}}" hint-placeholder-val="{{true}}">
+                  <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.1l-5.7 3.2 1.2-6.4-4.7-4.4 6.4-.8z" fill="#F6A934" stroke="#C47A12" stroke-width="1.2" stroke-linejoin="round"/></svg>
+                </sc-if>
+                {{m.text}}
+              </span>
+            </sc-for>
+          </div>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: #4A5F86">
+            <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.1l-5.7 3.2 1.2-6.4-4.7-4.4 6.4-.8z" fill="#A9B8D3"/></svg>
+            {{it.global}} en el mundo
+          </div>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+
+  <a href="AgregarMovilB.dc.html" style="position: absolute; right: 14px; bottom: 108px; height: 56px; padding: 0 22px 0 18px; display: flex; align-items: center; gap: 8px; border-radius: 28px; background: #F6A934; color: #1E3A6E; text-decoration: none; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; box-shadow: 0 10px 22px rgba(246,169,52,0.45)">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    Agregar
+  </a>
+
+  <nav aria-label="Secciones del grupo" style="position: absolute; left: 14px; right: 14px; bottom: 16px; height: 76px; box-sizing: border-box; padding: 8px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; background: #FFFFFF; border-radius: 38px; box-shadow: 0 12px 30px rgba(30,58,110,0.14)">
+    <sc-for list="{{nav}}" as="i" hint-placeholder-count="4">
+      <a href="{{i.href}}" aria-current="{{i.current}}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 30px; background: {{i.bg}}; text-decoration: none; color: #1E3A6E; font-size: 13px; font-weight: {{i.weight}}">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{i.stroke}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.icon}}"/></svg>
+        {{i.label}}
+      </a>
+    </sc-for>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    function fmt(v) { return String(v).replace('.', ','); }
+    var people = { N: ['Noa', '#2F6BB5'], V: ['Vera', '#C8443F'] };
+    function item(o) {
+      return {
+        title: o.title, meta: o.meta, poster: o.poster, ink: o.ink, global: fmt(o.global),
+        members: Object.keys(o.r).map(function (k) {
+          var v = o.r[k];
+          return { initial: k, color: people[k][1], has: v != null, text: v != null ? fmt(v) : 'sin evaluar', bg: v != null ? '#FDF1CF' : '#EEF3FA', aria: people[k][0] + ': ' + (v != null ? fmt(v) + ' de 5 estrellas' : 'sin evaluar') };
+        })
+      };
+    }
+    var items = [
+      item({ title: 'Superman', meta: '2025 · Acción', poster: '#2F4C86', ink: '#FDE7A8', global: 3.6, r: { N: null, V: null } }),
+      item({ title: 'Dune: Parte Dos', meta: '2024 · Ciencia ficción', poster: '#F6A934', ink: '#1E3A6E', global: 4.1, r: { N: 4.5, V: null } })
+    ];
+    var tabs = ['Pelis', 'Series', 'Anime', 'Juegos'].map(function (l, i) {
+      var on = i === 0;
+      return { label: l, on: on ? 'true' : 'false', bg: on ? '#F9D9E3' : 'transparent', weight: on ? 600 : 500 };
+    });
+    var icons = {
+      map: 'M7 6a2 2 0 1 1-4 0a2 2 0 1 1 4 0M20 5a2 2 0 1 1-4 0a2 2 0 1 1 4 0M14 18a2 2 0 1 1-4 0a2 2 0 1 1 4 0M6.8 6.7l3.9 9.5M16.6 6.5l-3.6 9.7M7 6l9-1',
+      cat: 'M6 3.5h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-12a2 2 0 0 1 2-2zM8 20.5h10a2 2 0 0 0 2-2V7',
+      plan: 'M6 5h12a2.5 2.5 0 0 1 2.5 2.5v10A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5v-10A2.5 2.5 0 0 1 6 5zM3.5 10h17M8 3v4M16 3v4',
+      more: 'M5 12h.01M12 12h.01M19 12h.01'
+    };
+    var nav = [['map', 'Mapa', 'MapaMovilB.dc.html'], ['cat', 'Catálogo', 'CatalogoMovilB.dc.html'], ['plan', 'Planes', 'PlanesMovilB.dc.html'], ['more', 'Más', 'MasMovilB.dc.html']].map(function (p) {
+      var on = p[0] === 'cat';
+      return { label: p[1], href: p[2], icon: icons[p[0]], bg: on ? '#F9D9E3' : 'transparent', weight: on ? 800 : 600, stroke: on ? '#1E3A6E' : '#4A5F86', current: on ? 'page' : 'false' };
+    });
+    return { items: items, tabs: tabs, nav: nav };
+  }
+}
+</script>
+</body>
+</html>

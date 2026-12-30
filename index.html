@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es" style="color-scheme: light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <!-- Solo imágenes propias, de TMDB/IGDB y de R2 firmadas (fase 3, tarea 3.2) -->
+    <meta http-equiv="Content-Security-Policy" content="img-src 'self' data: blob: https://image.tmdb.org https://images.igdb.com https://*.r2.cloudflarestorage.com" />
+    <meta name="theme-color" content="#EAF2FC" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <!-- Las fuentes de títulos y textos se piden junto con el JS, no cuando aparece el primer texto (Lighthouse, tarea 5.5) -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/fredoka/files/fredoka-latin-600-normal.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/nunito/files/nunito-latin-700-normal.woff2" />
+    <!-- La ilustración de la entrada en el teléfono: es lo más grande que se ve al abrir -->
+    <link rel="preload" as="image" fetchpriority="high" media="(max-width: 1023px)" href="/src/assets/seda/hola.webp" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="SilkLink" />
+    <title>SilkLink</title>
+    <!--
+      Esqueleto de carga (T-88, sistema-visual §9: esqueletos con la forma final, sin spinners). Se ve antes de que
+      corra el JS y lo reutiliza el router mientras cargan sesión, grupo y código de la ruta (src/lib/esqueleto.ts).
+      Solo en las pantallas de la app: en entrar, registro, invitación… queda el fondo sky de siempre.
+      Las formas son SVG para que el navegador las cuente como primer dibujo (FCP). Colores y radios: tokens.
+    -->
+    <script>
+      if (/^\/(g|inicio|biblioteca|ajustes|item|admin)(\/|$)/.test(location.pathname)) document.documentElement.classList.add("esq-app");
+    </script>
+    <style>
+      .esq { display: none; }
+      .esq-app .esq { display: block; min-height: 100dvh; background: var(--color-sky); }
+      .esq svg { display: block; fill: var(--color-surface); }
+      .esq rect { animation: esq-pulso 1.6s ease-in-out infinite; }
+      .esq .esq-lat rect { animation: none; }
+      .esq-main { display: flex; flex-direction: column; gap: 12px; max-width: 760px; padding: 14px 14px 120px; }
+      .esq-lat { display: none !important; }
+      .esq-pill { width: 210px; height: 54px; border-radius: 9999px; }
+      .esq-tit { width: 200px; height: 34px; margin: 6px 4px 4px; opacity: 0.75; }
+      .esq-card { width: 100%; height: 104px; }
+      .esq-nav { position: fixed; left: 14px; right: 14px; bottom: calc(16px + env(safe-area-inset-bottom)); width: calc(100% - 28px); height: 76px; }
+      @media (min-width: 1024px) {
+        .esq-lat { display: block !important; position: fixed; top: 14px; left: 14px; width: 290px; height: calc(100dvh - 28px); fill: var(--color-royal) !important; }
+        .esq-main { margin-left: 332px; padding: 26px 32px; gap: 14px; }
+        .esq-pill, .esq-nav { display: none !important; }
+        .esq-tit { width: 320px; height: 40px; margin: 0 0 8px; }
+        .esq-card { height: 120px; }
+      }
+      @keyframes esq-pulso { 50% { opacity: 0.6; } }
+      @media (prefers-reduced-motion: reduce) { .esq rect { animation: none; } }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div class="esq" aria-busy="true"><svg class="esq-lat" aria-hidden="true"><rect width="100%" height="100%" rx="34" /></svg><div class="esq-main"><svg class="esq-pill" aria-hidden="true"><rect width="100%" height="100%" rx="27" /></svg><svg class="esq-tit" aria-hidden="true"><rect width="100%" height="100%" rx="12" /></svg><svg class="esq-card" aria-hidden="true"><rect width="100%" height="100%" rx="28" /></svg><svg class="esq-card" aria-hidden="true"><rect width="100%" height="100%" rx="28" /></svg><svg class="esq-card" aria-hidden="true"><rect width="100%" height="100%" rx="28" /></svg></div><svg class="esq-nav" aria-hidden="true"><rect width="100%" height="100%" rx="38" /></svg></div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

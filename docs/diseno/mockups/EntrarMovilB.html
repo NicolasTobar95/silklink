@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Entrar · móvil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button,input{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E; display: flex; flex-direction: column; padding: 28px 22px 26px; box-sizing: border-box">
+  <div aria-hidden="true" style="position: absolute; right: -90px; top: -60px; width: 280px; height: 250px; border-radius: 58% 42% 50% 50% / 48% 56% 44% 52%; background: #F9D9E3"></div>
+  <div aria-hidden="true" style="position: absolute; left: -110px; bottom: 120px; width: 240px; height: 220px; border-radius: 46% 54% 60% 40% / 52% 44% 56% 48%; background: #FDF1CF"></div>
+
+  <div style="position: relative; display: flex; align-items: center; gap: 8px">
+    <svg width="32" height="32" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M6 20 C 10 4, 18 26, 22 8" stroke="#1E3A6E" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="20" r="4" fill="#F6A934"/><circle cx="22" cy="8" r="4" fill="#F07B7B"/></svg>
+    <span style="font-family: 'Fredoka', sans-serif; font-size: 22px; font-weight: 600">SilkLink</span>
+  </div>
+
+  <div style="position: relative; display: flex; align-items: flex-end; justify-content: space-between; margin-top: 36px">
+    <h1 style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 36px; font-weight: 600; line-height: 1.05">Hola de<br><span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: #C8443F">nuevo</span></h1>
+    <svg width="120" height="84" viewBox="0 0 120 86" aria-label="Seda saludando">
+      <circle cx="26" cy="62" r="14" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <circle cx="46" cy="60" r="17" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <circle cx="68" cy="56" r="19" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <path d="M84 22 Q80 10 74 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+      <path d="M98 22 Q102 10 108 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="74" cy="8" r="4.5" fill="#F6A934"/><circle cx="108" cy="8" r="4.5" fill="#F6A934"/>
+      <circle cx="91" cy="42" r="23" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <ellipse cx="83" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/><ellipse cx="99" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/>
+      <circle cx="84" cy="38.5" r="1.1" fill="#FFFFFF"/><circle cx="100" cy="38.5" r="1.1" fill="#FFFFFF"/>
+      <circle cx="77" cy="49" r="4" fill="#F7A9B8"/><circle cx="105" cy="49" r="4" fill="#F7A9B8"/>
+      <path d="M86 50 Q91 55 96 50" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <form style="position: relative; display: flex; flex-direction: column; gap: 16px; margin-top: 28px">
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <label for="e-correo" style="font-size: 15px; font-weight: 800">Correo</label>
+      <input id="e-correo" type="email" autocomplete="email" value="noa@correo.cl" style="height: 56px; padding: 0 18px; border: 2px solid #2F6BB5; border-radius: 20px; background: #FFFFFF; font-size: 16px; font-weight: 600; color: #1E3A6E; outline: none; box-sizing: border-box">
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <label for="e-pass" style="font-size: 15px; font-weight: 800">Contraseña</label>
+      <div style="position: relative">
+        <input id="e-pass" type="password" autocomplete="current-password" value="secreto123" style="width: 100%; height: 56px; padding: 0 56px 0 18px; border: 2px solid transparent; border-radius: 20px; background: #FFFFFF; font-size: 16px; color: #1E3A6E; box-shadow: 0 6px 16px rgba(30,58,110,0.06); box-sizing: border-box">
+        <button type="button" aria-label="Mostrar contraseña" style="position: absolute; right: 6px; top: 6px; width: 44px; height: 44px; border: none; border-radius: 22px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4A5F86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+      </div>
+    </div>
+    <a href="#" style="align-self: flex-end; font-size: 15px; font-weight: 800; color: #2F6BB5">¿Olvidaste tu contraseña?</a>
+    <a href="InicioMovilB.dc.html" style="height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 29px; background: #F6A934; color: #1E3A6E; text-decoration: none; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600; box-shadow: 0 10px 22px rgba(246,169,52,0.40); margin-top: 6px">Entrar</a>
+  </form>
+
+  <div style="position: relative; margin-top: auto; display: flex; justify-content: center; gap: 6px; font-size: 15px; font-weight: 600">
+    <span>¿Primera vez?</span>
+    <a href="RegistroMovilB.dc.html" style="font-weight: 800; color: #2F6BB5">Crear una cuenta</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793151143267,
+      "tag": "0000_auth_y_perfiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793151189701,
+      "tag": "0001_grupos",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1793151214299,
+      "tag": "0002_tecnicas",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1793173944776,
+      "tag": "0003_invites_code_check",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1793614075879,
+      "tag": "0004_catalogo_base",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1793614690238,
+      "tag": "0005_mapa",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1793722529293,
+      "tag": "0006_notas_desde_la_lista",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1793751447638,
+      "tag": "0007_planes",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1793751476115,
+      "tag": "0008_push",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1793881529935,
+      "tag": "0009_service_tokens_forbid_delete",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1793883300540,
+      "tag": "0010_notas_especiales",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1793884154852,
+      "tag": "0011_etiquetas",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1794860051523,
+      "tag": "0012_fecha_terminado",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1794888400922,
+      "tag": "0013_indices_lecturas",
+      "breakpoints": true
+    }
+  ]
+}

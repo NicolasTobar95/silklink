@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Ajustes del grupo · móvil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button,input{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E; display: flex; flex-direction: column">
+  <header style="flex-shrink: 0; display: flex; align-items: center; gap: 12px; padding: 14px 14px 6px">
+    <a href="MasMovilB.dc.html" aria-label="Volver" style="width: 52px; height: 52px; border-radius: 26px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(30,58,110,0.08)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+    <h1 style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 24px; font-weight: 600">Ajustes del grupo</h1>
+  </header>
+
+  <div style="flex-grow: 1; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 10px 14px 20px">
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <label for="g-nombre" style="margin-left: 6px; font-size: 15px; font-weight: 800">Nombre del grupo</label>
+      <input id="g-nombre" type="text" value="Los del depto" style="height: 56px; padding: 0 18px; border: none; border-radius: 22px; background: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600; color: #1E3A6E">
+    </div>
+
+    <section aria-labelledby="gm-int" style="display: flex; flex-direction: column; gap: 4px; padding: 10px; background: #FFFFFF; border-radius: 30px">
+      <h2 id="gm-int" style="margin: 6px 8px 6px; font-family: 'Fredoka', sans-serif; font-size: 19px; font-weight: 600">Integrantes <span style="font-family: 'Nunito', sans-serif; font-size: 15px; font-weight: 700; color: #4A5F86">4 de 20</span></h2>
+      <sc-for list="{{members}}" as="m" hint-placeholder-count="4">
+        <div style="display: flex; align-items: center; gap: 12px; padding: 6px 8px">
+          <span style="width: 42px; height: 42px; border-radius: 50%; background: {{m.color}}; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600; display: flex; align-items: center; justify-content: center; flex-shrink: 0">{{m.initial}}</span>
+          <span style="flex-grow: 1; font-size: 16px; font-weight: 800">{{m.name}}</span>
+          <sc-if value="{{m.hasTag}}" hint-placeholder-val="{{false}}"><span style="padding: 4px 10px; border-radius: 12px; background: {{m.tagBg}}; font-size: 12px; font-weight: 800">{{m.tag}}</span></sc-if>
+        </div>
+      </sc-for>
+    </section>
+
+    <section aria-labelledby="gm-inv" style="display: flex; flex-direction: column; gap: 12px; padding: 16px; background: #F9D9E3; border-radius: 30px">
+      <h2 id="gm-inv" style="margin: 0 4px; font-family: 'Fredoka', sans-serif; font-size: 19px; font-weight: 600">Invitación activa</h2>
+      <div style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: #FFFFFF; border-radius: 22px">
+        <span style="font-family: 'Fredoka', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: 0.14em">K7MQ-3XPA</span>
+        <span style="font-size: 14px; font-weight: 700; color: #4A5F86">3 de 10 usos · vence el 8 de octubre</span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+        <button type="button" style="height: 50px; border: none; border-radius: 25px; background: #F6A934; color: #1E3A6E; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer">Compartir link</button>
+        <button type="button" style="height: 50px; border: none; border-radius: 25px; background: #FFFFFF; color: #1E3A6E; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer">Copiar código</button>
+      </div>
+      <div style="display: flex; justify-content: space-between">
+        <button type="button" style="height: 40px; border: none; background: transparent; font-size: 14px; font-weight: 800; color: #1E3A6E; cursor: pointer">Nueva invitación</button>
+        <button type="button" style="height: 40px; border: none; background: transparent; font-size: 14px; font-weight: 800; color: #B23A35; cursor: pointer">Revocar</button>
+      </div>
+    </section>
+
+    <button type="button" style="height: 54px; border: none; border-radius: 27px; background: #FFFFFF; color: #B23A35; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; cursor: pointer">Salir del grupo</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var members = [
+      { initial: 'M', name: 'Martina', color: '#7B5EA7', tag: 'Creadora', tagBg: '#FDF1CF' },
+      { initial: 'N', name: 'Noa', color: '#2F6BB5', tag: 'Tú', tagBg: '#DCEBFA' },
+      { initial: 'J', name: 'Javi', color: '#2A8C74', tag: '' },
+      { initial: 'C', name: 'Cami', color: '#9A5B0F', tag: '' }
+    ].map(function (m) { m.hasTag = !!m.tag; m.tagBg = m.tagBg || '#EAF2FC'; return m; });
+    return { members: members };
+  }
+}
+</script>
+</body>
+</html>

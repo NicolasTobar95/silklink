@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Mi biblioteca · móvil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E">
+  <div aria-hidden="true" style="position: absolute; left: -70px; top: -60px; width: 230px; height: 210px; border-radius: 50%; background: #E2D6F2"></div>
+
+  <header style="position: relative; display: flex; flex-direction: column; gap: 12px; padding: 14px 14px 0">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <a href="MasMovilB.dc.html" aria-label="Volver" style="width: 52px; height: 52px; border-radius: 26px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(30,58,110,0.08)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+      <div style="display: flex; flex-direction: column">
+        <h1 style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 28px; font-weight: 600; line-height: 1.1">Mi <span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: #C8443F">biblioteca</span></h1>
+        <span style="display: flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 800; color: #4A5F86"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4A5F86" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.5" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Privada: solo tú la ves</span>
+      </div>
+    </div>
+    <div role="tablist" aria-label="Tipo" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 5px; background: #FFFFFF; border-radius: 26px">
+      <sc-for list="{{tabs}}" as="t" hint-placeholder-count="4">
+        <button type="button" role="tab" aria-selected="{{t.on}}" style="height: 42px; border: none; border-radius: 21px; background: {{t.bg}}; color: #1E3A6E; font-family: 'Fredoka', sans-serif; font-size: 15px; font-weight: {{t.weight}}; cursor: pointer">{{t.label}}</button>
+      </sc-for>
+    </div>
+    <div style="display: flex; gap: 8px; overflow: hidden">
+      <sc-for list="{{filters}}" as="f" hint-placeholder-count="5">
+        <button type="button" aria-pressed="{{f.on}}" style="height: 40px; padding: 0 14px; flex-shrink: 0; border: none; border-radius: 20px; background: {{f.bg}}; color: {{f.color}}; font-size: 14px; font-weight: 800; cursor: pointer">{{f.label}}</button>
+      </sc-for>
+    </div>
+  </header>
+
+  <div style="position: absolute; top: 236px; left: 14px; right: 14px; bottom: 100px; overflow: hidden; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-content: start">
+    <sc-for list="{{items}}" as="it" hint-placeholder-count="4">
+      <a href="FichaMovilB.dc.html" style="display: flex; flex-direction: column; gap: 8px; padding: 8px 8px 12px; background: #FFFFFF; border-radius: 26px; box-shadow: 0 8px 20px rgba(30,58,110,0.06); text-decoration: none; color: #1E3A6E">
+        <div style="position: relative; height: 196px; border-radius: 20px; background: {{it.poster}}; color: {{it.ink}}; display: flex; align-items: flex-end; padding: 10px; box-sizing: border-box; font-family: 'Fredoka', sans-serif; font-size: 15px; font-weight: 600">
+          {{it.title}}
+          <span style="position: absolute; top: 8px; right: 8px; height: 30px; padding: 0 10px; display: flex; align-items: center; gap: 4px; border-radius: 15px; background: #FFFFFF; color: #1E3A6E; font-family: 'Nunito', sans-serif; font-size: 14px; font-weight: 800"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.1l-5.7 3.2 1.2-6.4-4.7-4.4 6.4-.8z" fill="#F6A934" stroke="#C47A12" stroke-width="1.2" stroke-linejoin="round"/></svg>{{it.rating}}</span>
+        </div>
+        <span style="padding: 0 4px; font-size: 15px; font-weight: 800">{{it.title}}</span>
+        <span style="align-self: flex-start; margin: 0 4px; padding: 4px 10px; border-radius: 12px; background: {{it.statusBg}}; color: {{it.statusColor}}; font-size: 12px; font-weight: 800">{{it.status}}</span>
+      </a>
+    </sc-for>
+  </div>
+
+  <nav aria-label="Secciones del grupo" style="position: absolute; left: 14px; right: 14px; bottom: 16px; height: 76px; box-sizing: border-box; padding: 8px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; background: #FFFFFF; border-radius: 38px; box-shadow: 0 12px 30px rgba(30,58,110,0.14)">
+    <sc-for list="{{nav}}" as="i" hint-placeholder-count="4">
+      <a href="{{i.href}}" aria-current="{{i.current}}" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 30px; background: {{i.bg}}; text-decoration: none; color: #1E3A6E; font-size: 13px; font-weight: {{i.weight}}">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{i.stroke}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.icon}}"/></svg>
+        {{i.label}}
+      </a>
+    </sc-for>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    function bottomNav(active) {
+      var icons = {
+        map: 'M7 6a2 2 0 1 1-4 0a2 2 0 1 1 4 0M20 5a2 2 0 1 1-4 0a2 2 0 1 1 4 0M14 18a2 2 0 1 1-4 0a2 2 0 1 1 4 0M6.8 6.7l3.9 9.5M16.6 6.5l-3.6 9.7M7 6l9-1',
+        cat: 'M6 3.5h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-12a2 2 0 0 1 2-2zM8 20.5h10a2 2 0 0 0 2-2V7',
+        plan: 'M6 5h12a2.5 2.5 0 0 1 2.5 2.5v10A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5v-10A2.5 2.5 0 0 1 6 5zM3.5 10h17M8 3v4M16 3v4',
+        more: 'M5 12h.01M12 12h.01M19 12h.01'
+      };
+      return [['map', 'Mapa', 'MapaMovilB.dc.html'], ['cat', 'Catálogo', 'CatalogoMovilB.dc.html'], ['plan', 'Planes', 'PlanesMovilB.dc.html'], ['more', 'Más', 'MasMovilB.dc.html']].map(function (p) {
+        var on = p[0] === active;
+        return { label: p[1], href: p[2], icon: icons[p[0]], bg: on ? '#F9D9E3' : 'transparent', weight: on ? 800 : 600, stroke: on ? '#1E3A6E' : '#4A5F86', current: on ? 'page' : 'false' };
+      });
+    }
+    var tabs = ['Pelis', 'Series', 'Anime', 'Juegos'].map(function (l, i) {
+      var on = i === 0;
+      return { label: l, on: on ? 'true' : 'false', bg: on ? '#F9D9E3' : 'transparent', weight: on ? 600 : 500 };
+    });
+    var filters = ['Todas', 'Pendientes', 'Viendo', 'Vistas', 'Evaluadas'].map(function (l) {
+      var on = l === 'Evaluadas';
+      return { label: l, on: on ? 'true' : 'false', bg: on ? '#1E3A6E' : '#FFFFFF', color: on ? '#FFFFFF' : '#1E3A6E' };
+    });
+    var st = { 'Vista': ['#D7F0E6', '#1F5E48'], 'Sin estado': ['#EEF3FA', '#33497A'] };
+    var items = [
+      { title: 'Dune: Parte Dos', rating: '4,5', status: 'Vista', poster: '#F6A934', ink: '#1E3A6E' },
+      { title: 'Aftersun', rating: '5', status: 'Sin estado', poster: '#2F6BB5', ink: '#FFFFFF' },
+      { title: 'Perfect Days', rating: '4,5', status: 'Vista', poster: '#7B5EA7', ink: '#FFFFFF' },
+      { title: 'Past Lives', rating: '4', status: 'Vista', poster: '#F07B7B', ink: '#1E3A6E' }
+    ].map(function (it) { it.statusBg = st[it.status][0]; it.statusColor = st[it.status][1]; return it; });
+    return { tabs: tabs, filters: filters, items: items, nav: bottomNav('more') };
+  }
+}
+</script>
+</body>
+</html>

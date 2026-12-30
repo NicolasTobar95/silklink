@@ -1,0 +1,67 @@
+# CI en cada PR y en cada push a main (R-PL-25, R-PL-26).
+# Todo corre en local con Miniflare: no necesita secretos ni toca Cloudflare.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Activar pnpm (versión de packageManager)
+        run: corepack enable
+
+      - name: Instalar dependencias
+        run: pnpm install --frozen-lockfile
+
+      # En CI no existe .dev.vars: secretos de usar y tirar para el Worker local
+      - name: Secretos locales de prueba
+        run: |
+          {
+            echo "BETTER_AUTH_SECRET=$(openssl rand -hex 32)"
+            echo "TICK_SECRET=$(openssl rand -hex 32)"
+            echo "ALLOWED_EMAILS=*@silklink.test"
+          } > .dev.vars
+
+      - name: Lint, tipos y pruebas (spa, worker, node)
+        run: pnpm verify
+
+      # Falla si el Worker comprimido pasa de 2,5 MB (scripts/worker-size.mjs)
+      - name: Build y tamaño del Worker
+        run: pnpm build
+
+      - name: Navegadores de Playwright
+        run: pnpm exec playwright install --with-deps chromium webkit
+
+      # Las pruebas E2E usan la D1 local de Miniflare: sin migraciones no existe ninguna tabla
+      - name: Migrar la D1 local
+        run: pnpm db:migrate
+        env:
+          CI: "true"
+
+      - name: E2E (Chromium, WebKit móvil y PWA)
+        run: pnpm e2e
+        env:
+          CI: "true"
+
+      - name: Guardar trazas si algo falló
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-trazas
+          path: test-results/
+          retention-days: 7

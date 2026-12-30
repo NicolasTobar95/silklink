@@ -1,0 +1,30 @@
+# Secretos y variables del Worker en local. Copiar a .dev.vars y completar. Nunca subir .dev.vars al repo.
+# En staging y producción se cargan con: wrangler secret put NOMBRE --env staging|production
+# Las variables no secretas (APP_URL, ENVIRONMENT, EMAIL_FROM, ADMIN_EMAILS) viven en "vars" de wrangler.jsonc;
+# aquí solo se sobrescriben si hace falta en local.
+
+# --- Auth ---
+BETTER_AUTH_SECRET=             # openssl rand -hex 32
+ALLOWED_EMAILS=*@silklink.test  # quién puede registrarse (R-CG-03)
+
+# --- Catálogo ---
+TMDB_API_TOKEN=                 # "API Read Access Token" (v4) de themoviedb.org
+TWITCH_CLIENT_ID=               # IGDB usa credenciales de Twitch
+TWITCH_CLIENT_SECRET=
+
+# --- Cloudflare R2 (firmas de URLs con aws4fetch) ---
+R2_ACCOUNT_ID=
+R2_ACCESS_KEY_ID=
+R2_SECRET_ACCESS_KEY=
+R2_BUCKET=silklink-dev
+
+# --- Web Push (generar con: pnpm dlx web-push generate-vapid-keys) ---
+VAPID_PUBLIC_KEY=               # el mismo valor va en VITE_VAPID_PUBLIC_KEY (.env.local)
+VAPID_PRIVATE_KEY=
+VAPID_SUBJECT=mailto:tu-correo@ejemplo.com
+
+# --- Tick y rutas internas ---
+TICK_SECRET=                    # openssl rand -hex 32
+
+# --- Administración ---
+ADMIN_EMAILS=tu-correo@ejemplo.com

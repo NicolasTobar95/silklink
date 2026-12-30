@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Verificar correo · móvil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E; display: flex; flex-direction: column; align-items: center; padding: 18px 22px 24px; box-sizing: border-box; text-align: center">
+  <div aria-hidden="true" style="position: absolute; left: 50%; top: 120px; margin-left: -150px; width: 300px; height: 280px; border-radius: 58% 42% 50% 50% / 48% 56% 44% 52%; background: #F9D9E3"></div>
+  <span style="position: relative; align-self: flex-end; font-size: 14px; font-weight: 700; color: #4A5F86">Paso 2 de 2</span>
+
+  <div style="position: relative; margin-top: 70px; width: 240px; height: 190px">
+    <div aria-hidden="true" style="position: absolute; left: 112px; top: 18px; width: 116px; height: 80px; background: #FFFFFF; border-radius: 16px; transform: rotate(8deg); box-shadow: 0 12px 26px rgba(30,58,110,0.14)">
+      <svg width="116" height="80" viewBox="0 0 116 80" aria-hidden="true"><path d="M8 12 L58 46 L108 12" fill="none" stroke="#2F6BB5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div style="position: absolute; right: -8px; top: -8px; width: 26px; height: 26px; border-radius: 50%; background: #C8443F; color: #FFFFFF; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">1</div>
+    </div>
+    <svg width="160" height="114" viewBox="0 0 120 86" style="position: absolute; left: 0; bottom: 0" aria-label="Seda esperando el correo">
+      <circle cx="26" cy="62" r="14" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <circle cx="46" cy="60" r="17" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <circle cx="68" cy="56" r="19" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <path d="M84 22 Q80 10 74 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+      <path d="M98 22 Q102 10 108 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="74" cy="8" r="4.5" fill="#F6A934"/><circle cx="108" cy="8" r="4.5" fill="#F6A934"/>
+      <circle cx="91" cy="42" r="23" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+      <ellipse cx="85" cy="38" rx="3.2" ry="4" fill="#1E3A6E"/><ellipse cx="101" cy="38" rx="3.2" ry="4" fill="#1E3A6E"/>
+      <circle cx="77" cy="49" r="4" fill="#F7A9B8"/><circle cx="105" cy="49" r="4" fill="#F7A9B8"/>
+      <ellipse cx="92" cy="52" rx="3" ry="3.6" fill="#1E3A6E"/>
+    </svg>
+  </div>
+
+  <h1 style="position: relative; margin: 30px 0 0; font-family: 'Fredoka', sans-serif; font-size: 32px; font-weight: 600; line-height: 1.1">Revisa tu <span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: #C8443F">correo</span></h1>
+  <p style="position: relative; margin: 12px 0 0; font-size: 17px; line-height: 1.5; color: #33497A">Te mandamos un enlace a <strong style="color: #1E3A6E">noa@correo.cl</strong>. Ábrelo para activar tu cuenta.</p>
+  <p style="position: relative; margin: 10px 0 0; font-size: 15px; font-weight: 600; color: #4A5F86">¿No llegó? Revisa también spam o promociones.</p>
+
+  <div style="position: relative; margin-top: auto; width: 100%; display: flex; flex-direction: column; gap: 10px">
+    <button type="button" disabled style="height: 58px; border: none; border-radius: 29px; background: #FFFFFF; color: #4A5F86; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; box-shadow: 0 8px 20px rgba(30,58,110,0.08)">Reenviar en 45 s</button>
+    <a href="RegistroMovilB.dc.html" style="height: 50px; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 800; color: #2F6BB5">Usar otro correo</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

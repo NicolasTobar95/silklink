@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Ajustes del grupo · escritorio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button,input{font-family:inherit}
+</style>
+</helmet>
+<div style="height: 100vh; min-height: 680px; display: grid; grid-template-columns: 290px minmax(0, 1fr); background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E; overflow: hidden">
+  <aside style="position: relative; margin: 14px 0 14px 14px; display: flex; flex-direction: column; gap: 18px; padding: 22px 14px 14px; background: #2F6BB5; color: #FFFFFF; border-radius: 34px; overflow: hidden; box-sizing: border-box; min-height: 0">
+    <div aria-hidden="true" style="position: absolute; right: -60px; top: 200px; width: 160px; height: 160px; border-radius: 50%; background: #3B7BC8"></div>
+    <div style="position: relative; display: flex; align-items: center; gap: 10px; padding: 0 8px">
+      <svg width="36" height="36" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M6 20 C 10 4, 18 26, 22 8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="20" r="4" fill="#F6A934"/><circle cx="22" cy="8" r="4" fill="#F07B7B"/></svg>
+      <span style="font-family: 'Fredoka', sans-serif; font-size: 26px; font-weight: 600">SilkLink</span>
+    </div>
+    <button type="button" aria-label="Cambiar de grupo" style="position: relative; display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 10px; border: none; border-radius: 26px; background: #FFFFFF; color: #1E3A6E; text-align: left; cursor: pointer">
+      <div style="display: flex">
+        <div style="width: 38px; height: 38px; box-sizing: border-box; border-radius: 50%; background: #2F6BB5; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF">N</div>
+        <div style="width: 38px; height: 38px; box-sizing: border-box; border-radius: 50%; background: #C8443F; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF; margin-left: -12px">V</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1">
+        <span style="font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 17px">Noa &amp; Vera</span>
+        <span style="font-size: 13px; font-weight: 700; color: #4A5F86">Pareja</span>
+      </div>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"/></svg>
+    </button>
+    <nav aria-label="Secciones del grupo" style="position: relative; display: flex; flex-direction: column; gap: 2px">
+      <sc-for list="{{nav}}" as="i" hint-placeholder-count="4">
+        <a href="{{i.href}}" aria-current="{{i.current}}" style="display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 16px; border-radius: 24px; text-decoration: none; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: {{i.weight}}; color: {{i.color}}; background: {{i.bg}}">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{i.color}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.icon}}"/></svg>
+          {{i.label}}
+        </a>
+      </sc-for>
+    </nav>
+    <div style="position: relative; height: 2px; border-radius: 1px; background: rgba(255,255,255,0.2)"></div>
+    <nav aria-label="Más" style="position: relative; display: flex; flex-direction: column; gap: 2px">
+      <sc-for list="{{nav2}}" as="i" hint-placeholder-count="3">
+        <a href="{{i.href}}" aria-current="{{i.current}}" style="display: flex; align-items: center; gap: 12px; height: 46px; padding: 0 16px; border-radius: 23px; text-decoration: none; font-size: 15px; font-weight: 700; color: {{i.color}}; background: {{i.bg}}">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{i.color}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.icon}}"/></svg>
+          {{i.label}}
+        </a>
+      </sc-for>
+    </nav>
+    <a href="AjustesCuentaEscritorioB.dc.html" style="position: relative; margin-top: auto; display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 26px; background: rgba(255,255,255,0.14); text-decoration: none; color: #FFFFFF">
+      <span style="width: 40px; height: 40px; border-radius: 50%; background: #FDF1CF; color: #1E3A6E; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; display: flex; align-items: center; justify-content: center">N</span>
+      <span style="display: flex; flex-direction: column; flex-grow: 1"><span style="font-weight: 800; font-size: 15px">Noa</span><span style="font-size: 13px; font-weight: 600">Mi cuenta</span></span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+  </aside>
+  <main style="display: flex; flex-direction: column; gap: 20px; padding: 26px 32px; overflow: auto; min-height: 0">
+    <h1 style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 32px; font-weight: 600">Ajustes del <span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: #C8443F">grupo</span></h1>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 20px; align-items: start">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <section aria-labelledby="gd-nombre" style="display: flex; flex-direction: column; gap: 10px; padding: 22px; background: #FFFFFF; border-radius: 32px; box-shadow: 0 10px 26px rgba(30,58,110,0.06)">
+          <label id="gd-nombre" for="gd-nombre-in" style="font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 600">Nombre</label>
+          <div style="display: flex; gap: 10px">
+            <input id="gd-nombre-in" type="text" value="Noa &amp; Vera" style="flex-grow: 1; min-width: 0; height: 56px; padding: 0 18px; border: none; border-radius: 20px; background: #EAF2FC; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600; color: #1E3A6E">
+            <button type="button" style="height: 56px; padding: 0 22px; border: none; border-radius: 28px; background: #F6A934; color: #1E3A6E; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer">Guardar</button>
+          </div>
+          <span style="font-size: 14px; font-weight: 700; color: #4A5F86">Pareja · creado el 3 de marzo de 2022</span>
+        </section>
+        <section aria-labelledby="gd-int" style="display: flex; flex-direction: column; gap: 6px; padding: 18px; background: #FFFFFF; border-radius: 32px; box-shadow: 0 10px 26px rgba(30,58,110,0.06)">
+          <h2 id="gd-int" style="margin: 4px 6px 8px; font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 600">Integrantes <span style="font-family: 'Nunito', sans-serif; font-size: 15px; font-weight: 700; color: #4A5F86">2 de 2</span></h2>
+          <div style="display: flex; align-items: center; gap: 12px; padding: 8px">
+            <span style="width: 46px; height: 46px; border-radius: 50%; background: #2F6BB5; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 19px; font-weight: 600; display: flex; align-items: center; justify-content: center">N</span>
+            <span style="flex-grow: 1; font-size: 16px; font-weight: 800">Noa</span>
+            <span style="padding: 5px 12px; border-radius: 12px; background: #FDF1CF; font-size: 13px; font-weight: 800">Creador · tú</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; padding: 8px">
+            <span style="width: 46px; height: 46px; border-radius: 50%; background: #C8443F; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 19px; font-weight: 600; display: flex; align-items: center; justify-content: center">V</span>
+            <span style="flex-grow: 1; font-size: 16px; font-weight: 800">Vera</span>
+            <button type="button" style="height: 42px; padding: 0 16px; border: none; border-radius: 21px; background: #EAF2FC; font-size: 14px; font-weight: 800; color: #B23A35; cursor: pointer">Quitar del grupo</button>
+          </div>
+        </section>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <section aria-labelledby="gd-inv" style="display: flex; align-items: center; gap: 16px; padding: 22px; background: #F9D9E3; border-radius: 32px">
+          <svg width="110" height="80" viewBox="0 0 120 86" aria-hidden="true" style="flex-shrink: 0">
+            <circle cx="26" cy="62" r="14" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+            <circle cx="46" cy="60" r="17" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+            <circle cx="68" cy="56" r="19" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+            <path d="M84 22 Q80 10 74 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+            <path d="M98 22 Q102 10 108 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="74" cy="8" r="4.5" fill="#F6A934"/><circle cx="108" cy="8" r="4.5" fill="#F6A934"/>
+            <circle cx="91" cy="42" r="23" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+            <path d="M80 41 Q83.5 37 87 41" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/><path d="M95 41 Q98.5 37 102 41" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="77" cy="49" r="4" fill="#F7A9B8"/><circle cx="105" cy="49" r="4" fill="#F7A9B8"/>
+            <path d="M86 50 Q91 55 96 50" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+          <div style="display: flex; flex-direction: column; gap: 4px">
+            <h2 id="gd-inv" style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 600">La pareja está completa</h2>
+            <span style="font-size: 15px; font-weight: 600; line-height: 1.45; color: #33497A">No se pueden crear invitaciones nuevas. Si quieren sumar a más gente, creen un grupo.</span>
+          </div>
+        </section>
+        <section aria-labelledby="gd-salir" style="display: flex; flex-direction: column; gap: 12px; padding: 22px; background: #FFFFFF; border-radius: 32px; box-shadow: 0 10px 26px rgba(30,58,110,0.06)">
+          <h2 id="gd-salir" style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 20px; font-weight: 600">Salir o archivar</h2>
+          <span style="font-size: 15px; font-weight: 600; line-height: 1.45; color: #33497A">Lo que creaste se queda en el grupo. Si sales, Vera pasa a ser quien administra.</span>
+          <div style="display: flex; gap: 10px">
+            <button type="button" style="height: 52px; padding: 0 20px; border: none; border-radius: 26px; background: #EAF2FC; color: #B23A35; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer">Salir del grupo</button>
+            <button type="button" style="height: 52px; padding: 0 20px; border: none; border-radius: 26px; background: #EAF2FC; color: #B23A35; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer">Archivar grupo</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    function sidebar(active) {
+      var icons = {
+        map: 'M7 6a2 2 0 1 1-4 0a2 2 0 1 1 4 0M20 5a2 2 0 1 1-4 0a2 2 0 1 1 4 0M14 18a2 2 0 1 1-4 0a2 2 0 1 1 4 0M6.8 6.7l3.9 9.5M16.6 6.5l-3.6 9.7M7 6l9-1',
+        cat: 'M6 3.5h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-12a2 2 0 0 1 2-2zM8 20.5h10a2 2 0 0 0 2-2V7',
+        plan: 'M6 5h12a2.5 2.5 0 0 1 2.5 2.5v10A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5v-10A2.5 2.5 0 0 1 6 5zM3.5 10h17M8 3v4M16 3v4',
+        act: 'M20.5 12a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0M12 7.5V12l3 2',
+        lib: 'M7 3.5h10a1 1 0 0 1 1 1v16l-6-4-6 4v-16a1 1 0 0 1 1-1z',
+        trash: 'M4 7h16M9.5 7V4.5h5V7M6 7l1 12.5A1.5 1.5 0 0 0 8.5 21h7a1.5 1.5 0 0 0 1.5-1.5L18 7M10 11v6M14 11v6',
+        group: 'M9 11a3.5 3.5 0 1 0 0-7a3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14a6 6 0 0 1 3.5 6'
+      };
+      function mk(list) {
+        return list.map(function (p) {
+          var on = p[0] === active;
+          return { label: p[1], href: p[2], icon: icons[p[0]], color: on ? '#1E3A6E' : '#FFFFFF', bg: on ? '#F9D9E3' : 'transparent', weight: on ? 600 : 500, current: on ? 'page' : 'false' };
+        });
+      }
+      return {
+        nav: mk([['map', 'Mapa', 'MapaEscritorioB.dc.html'], ['cat', 'Catálogo', 'CatalogoEscritorioB.dc.html'], ['plan', 'Planes', 'PlanesEscritorioB.dc.html'], ['act', 'Actividad', 'PapeleraEscritorioB.dc.html']]),
+        nav2: mk([['lib', 'Mi biblioteca', 'BibliotecaEscritorioB.dc.html'], ['trash', 'Papelera', 'PapeleraEscritorioB.dc.html'], ['group', 'Ajustes del grupo', 'AjustesGrupoEscritorioB.dc.html']])
+      };
+    }
+    var sb = sidebar('group');
+    return { nav: sb.nav, nav2: sb.nav2 };
+  }
+}
+</script>
+</body>
+</html>

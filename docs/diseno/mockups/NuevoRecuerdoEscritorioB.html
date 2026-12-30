@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Nuevo recuerdo · escritorio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button,input,textarea{font-family:inherit}
+</style>
+</helmet>
+<div style="height: 100vh; min-height: 680px; position: relative; display: grid; grid-template-columns: 290px minmax(0, 1fr); background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E; overflow: hidden">
+  <aside style="position: relative; margin: 14px 0 14px 14px; display: flex; flex-direction: column; gap: 18px; padding: 22px 14px 14px; background: #2F6BB5; color: #FFFFFF; border-radius: 34px; overflow: hidden; box-sizing: border-box; min-height: 0">
+    <div aria-hidden="true" style="position: absolute; right: -60px; top: 200px; width: 160px; height: 160px; border-radius: 50%; background: #3B7BC8"></div>
+    <div style="position: relative; display: flex; align-items: center; gap: 10px; padding: 0 8px">
+      <svg width="36" height="36" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M6 20 C 10 4, 18 26, 22 8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="20" r="4" fill="#F6A934"/><circle cx="22" cy="8" r="4" fill="#F07B7B"/></svg>
+      <span style="font-family: 'Fredoka', sans-serif; font-size: 26px; font-weight: 600">SilkLink</span>
+    </div>
+    <button type="button" aria-label="Cambiar de grupo" style="position: relative; display: flex; align-items: center; gap: 12px; padding: 10px 14px 10px 10px; border: none; border-radius: 26px; background: #FFFFFF; color: #1E3A6E; text-align: left; cursor: pointer">
+      <div style="display: flex">
+        <div style="width: 38px; height: 38px; box-sizing: border-box; border-radius: 50%; background: #2F6BB5; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF">N</div>
+        <div style="width: 38px; height: 38px; box-sizing: border-box; border-radius: 50%; background: #C8443F; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; display: flex; align-items: center; justify-content: center; border: 3px solid #FFFFFF; margin-left: -12px">V</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 1px; flex-grow: 1">
+        <span style="font-family: 'Fredoka', sans-serif; font-weight: 600; font-size: 17px">Noa &amp; Vera</span>
+        <span style="font-size: 13px; font-weight: 700; color: #4A5F86">Pareja</span>
+      </div>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"/></svg>
+    </button>
+    <nav aria-label="Secciones del grupo" style="position: relative; display: flex; flex-direction: column; gap: 2px">
+      <sc-for list="{{nav}}" as="i" hint-placeholder-count="4">
+        <a href="{{i.href}}" aria-current="{{i.current}}" style="display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 16px; border-radius: 24px; text-decoration: none; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: {{i.weight}}; color: {{i.color}}; background: {{i.bg}}">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{i.color}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.icon}}"/></svg>
+          {{i.label}}
+        </a>
+      </sc-for>
+    </nav>
+    <div style="position: relative; height: 2px; border-radius: 1px; background: rgba(255,255,255,0.2)"></div>
+    <nav aria-label="Más" style="position: relative; display: flex; flex-direction: column; gap: 2px">
+      <sc-for list="{{nav2}}" as="i" hint-placeholder-count="3">
+        <a href="{{i.href}}" aria-current="{{i.current}}" style="display: flex; align-items: center; gap: 12px; height: 46px; padding: 0 16px; border-radius: 23px; text-decoration: none; font-size: 15px; font-weight: 700; color: {{i.color}}; background: {{i.bg}}">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{i.color}}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{i.icon}}"/></svg>
+          {{i.label}}
+        </a>
+      </sc-for>
+    </nav>
+    <a href="AjustesCuentaEscritorioB.dc.html" style="position: relative; margin-top: auto; display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 26px; background: rgba(255,255,255,0.14); text-decoration: none; color: #FFFFFF">
+      <span style="width: 40px; height: 40px; border-radius: 50%; background: #FDF1CF; color: #1E3A6E; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; display: flex; align-items: center; justify-content: center">N</span>
+      <span style="display: flex; flex-direction: column; flex-grow: 1"><span style="font-weight: 800; font-size: 15px">Noa</span><span style="font-size: 13px; font-weight: 600">Mi cuenta</span></span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+  </aside>
+  <main aria-hidden="true" style="position: relative; overflow: hidden">
+    <div style="position: absolute; left: 160px; top: 40px; width: 380px; height: 300px; border-radius: 58% 42% 50% 50% / 48% 56% 44% 52%; background: #F9D9E3"></div>
+    <div style="position: absolute; left: 40px; top: 400px; width: 340px; height: 300px; border-radius: 46% 54% 60% 40% / 52% 44% 56% 48%; background: #FDF1CF"></div>
+    <div style="position: absolute; left: 80px; top: 90px; width: 156px; height: 176px; border-radius: 26px; background: #FFFFFF; transform: rotate(-4deg)"></div>
+    <div style="position: absolute; left: 420px; top: 300px; width: 156px; height: 176px; border-radius: 26px; background: #FFFFFF; transform: rotate(3deg)"></div>
+  </main>
+
+  <div style="position: absolute; inset: 0; background: rgba(30,58,110,0.40); display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box">
+    <section role="dialog" aria-modal="true" aria-labelledby="nr-titulo" style="width: 100%; max-width: 820px; max-height: 100%; overflow: auto; display: flex; flex-direction: column; gap: 22px; padding: 30px; box-sizing: border-box; background: #FFFFFF; border-radius: 40px; box-shadow: 0 30px 70px rgba(30,58,110,0.28)">
+      <div style="display: flex; align-items: center; justify-content: space-between">
+        <h2 id="nr-titulo" style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 32px; font-weight: 600">¿Qué vivieron <span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: #C8443F">hoy</span>?</h2>
+        <a href="MapaEscritorioB.dc.html" aria-label="Cerrar" style="width: 50px; height: 50px; border-radius: 25px; background: #EAF2FC; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 28px">
+        <div style="display: flex; flex-direction: column; gap: 18px">
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="dn-titulo" style="font-size: 15px; font-weight: 800">Título</label>
+            <input id="dn-titulo" type="text" value="Fondas en el Parque O'Higgins" style="height: 56px; padding: 0 18px; border: 2px solid #2F6BB5; border-radius: 20px; background: #FFFFFF; font-size: 16px; font-weight: 600; color: #1E3A6E; outline: none">
+          </div>
+          <fieldset style="margin: 0; padding: 0; border: none; display: flex; flex-direction: column; gap: 8px">
+            <legend style="font-size: 15px; font-weight: 800; margin-bottom: 6px">¿Cuándo fue?</legend>
+            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 5px; background: #EAF2FC; border-radius: 26px">
+              <label style="height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 21px; background: #FFFFFF; font-size: 15px; font-weight: 800; box-shadow: 0 2px 6px rgba(30,58,110,0.08); cursor: pointer"><input type="radio" name="dprec" checked style="position: absolute; opacity: 0">Día exacto</label>
+              <label style="height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 21px; font-size: 15px; font-weight: 700; cursor: pointer"><input type="radio" name="dprec" style="position: absolute; opacity: 0">Mes</label>
+              <label style="height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 21px; font-size: 15px; font-weight: 700; cursor: pointer"><input type="radio" name="dprec" style="position: absolute; opacity: 0">Año</label>
+            </div>
+            <label for="dn-fecha" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Fecha</label>
+            <input id="dn-fecha" type="text" value="18 de septiembre de 2026" style="height: 56px; padding: 0 18px; border: none; border-radius: 20px; background: #EAF2FC; font-size: 16px; font-weight: 600; color: #1E3A6E">
+          </fieldset>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <label for="dn-texto" style="font-size: 15px; font-weight: 800">¿Qué pasó? <span style="font-weight: 600; color: #4A5F86">(opcional)</span></label>
+            <textarea id="dn-texto" rows="4" style="padding: 14px 18px; border: none; border-radius: 20px; background: #EAF2FC; font-size: 16px; line-height: 1.5; color: #1E3A6E; resize: vertical">Terremoto, una cueca muy mal bailada y un anticucho que todavía recordamos.</textarea>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 18px">
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <div style="display: flex; justify-content: space-between; align-items: baseline">
+              <span style="font-size: 15px; font-weight: 800">Fotos</span>
+              <span style="font-size: 14px; font-weight: 700; color: #4A5F86">3 de 10</span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+              <div style="aspect-ratio: 1; border-radius: 22px; background: #F9D9E3"></div>
+              <div style="aspect-ratio: 1; border-radius: 22px; background: #FDF1CF"></div>
+              <div style="aspect-ratio: 1; border-radius: 22px; background: #EAF2FC; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 12px; box-sizing: border-box">
+                <span style="font-size: 13px; font-weight: 800; color: #33497A">Achicando…</span>
+                <div style="height: 8px; border-radius: 4px; background: #DCEBFA"><div style="width: 60%; height: 8px; border-radius: 4px; background: #2F6BB5"></div></div>
+              </div>
+            </div>
+            <button type="button" style="height: 70px; display: flex; align-items: center; justify-content: center; gap: 10px; border: 2.5px dashed #8EA9C8; border-radius: 24px; background: transparent; font-size: 15px; font-weight: 800; color: #1E3A6E; cursor: pointer">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2F6BB5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M20.5 16l-5-5-8 8"/></svg>
+              Arrastra fotos o elígelas
+            </button>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <span style="font-size: 15px; font-weight: 800">Lugares, pelis o juegos</span>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px">
+              <span style="height: 40px; padding: 0 6px 0 14px; display: flex; align-items: center; gap: 4px; border-radius: 20px; background: #DCEBFA; font-size: 14px; font-weight: 800">Parque O'Higgins<button type="button" aria-label="Quitar Parque O'Higgins" style="width: 32px; height: 32px; border: none; border-radius: 16px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span>
+              <button type="button" style="height: 40px; padding: 0 16px; border: 2px dashed #8EA9C8; border-radius: 20px; background: transparent; font-size: 14px; font-weight: 800; color: #1E3A6E; cursor: pointer">+ Agregar</button>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <span style="font-size: 15px; font-weight: 800">Conectar con</span>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px">
+              <span style="height: 40px; padding: 0 6px 0 12px; display: flex; align-items: center; gap: 6px; border-radius: 20px; background: #F9D9E3; font-size: 14px; font-weight: 800">
+                <svg width="18" height="18" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M6 20 C 10 4, 18 26, 22 8" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/></svg>
+                Año nuevo en Valpo
+                <button type="button" aria-label="Quitar conexión" style="width: 32px; height: 32px; border: none; border-radius: 16px; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              </span>
+              <button type="button" style="height: 40px; padding: 0 16px; border: 2px dashed #8EA9C8; border-radius: 20px; background: transparent; font-size: 14px; font-weight: 800; color: #1E3A6E; cursor: pointer">Elegir recuerdo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 6px">
+        <span style="font-size: 14px; font-weight: 600; color: #4A5F86">Aparecerá en el mapa junto a <strong style="color: #1E3A6E">Año nuevo en Valpo</strong>.</span>
+        <div style="display: flex; gap: 10px">
+          <a href="MapaEscritorioB.dc.html" style="height: 56px; padding: 0 22px; display: flex; align-items: center; border-radius: 28px; background: #EAF2FC; text-decoration: none; color: #1E3A6E; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600">Cancelar</a>
+          <button type="button" style="height: 56px; padding: 0 26px; border: none; border-radius: 28px; background: #F6A934; color: #1E3A6E; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; box-shadow: 0 10px 22px rgba(246,169,52,0.40); cursor: pointer">Guardar recuerdo</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    function sidebar(active) {
+      var icons = {
+        map: 'M7 6a2 2 0 1 1-4 0a2 2 0 1 1 4 0M20 5a2 2 0 1 1-4 0a2 2 0 1 1 4 0M14 18a2 2 0 1 1-4 0a2 2 0 1 1 4 0M6.8 6.7l3.9 9.5M16.6 6.5l-3.6 9.7M7 6l9-1',
+        cat: 'M6 3.5h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-12a2 2 0 0 1 2-2zM8 20.5h10a2 2 0 0 0 2-2V7',
+        plan: 'M6 5h12a2.5 2.5 0 0 1 2.5 2.5v10A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5v-10A2.5 2.5 0 0 1 6 5zM3.5 10h17M8 3v4M16 3v4',
+        act: 'M20.5 12a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0M12 7.5V12l3 2',
+        lib: 'M7 3.5h10a1 1 0 0 1 1 1v16l-6-4-6 4v-16a1 1 0 0 1 1-1z',
+        trash: 'M4 7h16M9.5 7V4.5h5V7M6 7l1 12.5A1.5 1.5 0 0 0 8.5 21h7a1.5 1.5 0 0 0 1.5-1.5L18 7M10 11v6M14 11v6',
+        group: 'M9 11a3.5 3.5 0 1 0 0-7a3.5 3.5 0 0 0 0 7zM2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14a6 6 0 0 1 3.5 6'
+      };
+      function mk(list) {
+        return list.map(function (p) {
+          var on = p[0] === active;
+          return { label: p[1], href: p[2], icon: icons[p[0]], color: on ? '#1E3A6E' : '#FFFFFF', bg: on ? '#F9D9E3' : 'transparent', weight: on ? 600 : 500, current: on ? 'page' : 'false' };
+        });
+      }
+      return {
+        nav: mk([['map', 'Mapa', 'MapaEscritorioB.dc.html'], ['cat', 'Catálogo', 'CatalogoEscritorioB.dc.html'], ['plan', 'Planes', 'PlanesEscritorioB.dc.html'], ['act', 'Actividad', 'PapeleraEscritorioB.dc.html']]),
+        nav2: mk([['lib', 'Mi biblioteca', 'BibliotecaEscritorioB.dc.html'], ['trash', 'Papelera', 'PapeleraEscritorioB.dc.html'], ['group', 'Ajustes del grupo', 'AjustesGrupoEscritorioB.dc.html']])
+      };
+    }
+    var sb = sidebar('map');
+    return { nav: sb.nav, nav2: sb.nav2 };
+  }
+}
+</script>
+</body>
+</html>

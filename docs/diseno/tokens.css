@@ -1,0 +1,146 @@
+/*
+ * SilkLink · tokens de diseño (B · Pastel redondito)
+ *
+ * Copiar el bloque @theme a app/globals.css (Tailwind CSS v4).
+ * REGLA: ningún componente usa colores, radios ni sombras sueltos.
+ * Todo sale de estas variables (clases de Tailwind generadas o var(--...)).
+ * Solo modo claro en el MVP (D-11).
+ */
+
+@import "tailwindcss";
+
+@theme {
+  /* ---------- Superficies ---------- */
+  --color-sky: #EAF2FC;          /* fondo general de toda la app */
+  --color-surface: #FFFFFF;      /* tarjetas, inputs sobre fondo sky, barras */
+  --color-tint: #EEF3FA;         /* "sin evaluar", estrella vacía rellena */
+  --color-pink: #F9D9E3;         /* activo (nav, tabs), cabeceras de detalle, invitación */
+  --color-cream: #FDF1CF;        /* chips de item, ficha, notas, avisos suaves */
+  --color-lilac: #E2D6F2;        /* manchas decorativas */
+  --color-mint: #D7F0E6;         /* éxito, "Visto", papelera tranquilizadora */
+  --color-blue-tint: #DCEBFA;    /* "Pendiente", chips de lugar */
+
+  /* ---------- Texto ---------- */
+  --color-navy: #1E3A6E;         /* texto principal, íconos, botones secundarios */
+  --color-navy-2: #33497A;       /* párrafos secundarios */
+  --color-ink-soft: #4A5F86;     /* metadatos, ayudas, íconos inactivos */
+
+  /* ---------- Marca y acciones ---------- */
+  --color-royal: #2F6BB5;        /* barra lateral, links, foco, hilos del mapa, botón "Unirme" */
+  --color-royal-2: #3B7BC8;      /* decoración sobre royal */
+  --color-mustard: #F6A934;      /* acción principal (con texto navy), estrellas */
+  --color-mustard-line: #C47A12; /* borde de estrellas y stickers */
+  --color-amber-text: #8F5610;   /* texto ámbar sobre sky o blanco */
+  --color-amber-dark: #6B3F05;   /* texto sobre cream (chip "Juntos 4,3 ★") */
+  --color-coral: #C8443F;        /* SOLO palabra destacada grande (≥ 24 px) y avatar */
+  --color-coral-dark: #B23A35;   /* errores, acciones destructivas, etiquetas de hilo */
+  --color-coral-light: #F07B7B;  /* stickers decorativos */
+  --color-sticker-blue: #8EC5E8; /* stickers decorativos */
+  --color-success: #1F5E48;      /* texto sobre mint */
+  --color-dash: #8EA9C8;         /* bordes punteados de "agregar" */
+  --color-star-empty: #A9B8D3;   /* borde de estrella vacía */
+  --color-switch-off: #C9D5E6;
+
+  /* ---------- Mascota ---------- */
+  --color-seda-body: #FFFDF7;
+  --color-seda-cheek: #F7A9B8;
+
+  /* ---------- Colores de integrantes (orden de ingreso al grupo) ----------
+     Todos pasan 4,5:1 con texto blanco. Si hay más de 8, se repite el ciclo. */
+  --color-member-1: #2F6BB5;
+  --color-member-2: #C8443F;
+  --color-member-3: #7B5EA7;
+  --color-member-4: #237A65;
+  --color-member-5: #9A5B0F;
+  --color-member-6: #1E3A6E;
+  --color-member-7: #5E6EA8;
+  --color-member-8: #A8476F;
+
+  /* ---------- Géneros (T-69): un color por género, igual en toda la app. Texto navy (≥ 6,5:1).
+     Los nombres de TMDB e IGDB se agrupan por género en src/features/catalogo/generos.ts ---------- */
+  --color-genre-accion: #EFC8C8;
+  --color-genre-aventura: #CFF7DB;
+  --color-genre-animacion: #DFC2F4;
+  --color-genre-comedia: #F2EFD4;
+  --color-genre-crimen: #C2ECF4;
+  --color-genre-documental: #F7CFE5;
+  --color-genre-drama: #D1EFC8;
+  --color-genre-familia: #D1CFF7;
+  --color-genre-fantasia: #F4D3C2;
+  --color-genre-historia: #D4F2E7;
+  --color-genre-terror: #F0C2F4;
+  --color-genre-musica: #EEF7CF;
+  --color-genre-misterio: #C8DBEF;
+  --color-genre-romance: #F7CFD7;
+  --color-genre-ciencia-ficcion: #C2F4C7;
+  --color-genre-suspense: #DFD4F2;
+  --color-genre-belica: #F4E4C2;
+  --color-genre-politica: #CFF7F5;
+  --color-genre-western: #EFC8E5;
+  --color-genre-pelicula-tv: #E1F7CF;
+  --color-genre-reality: #C2CBF4;
+  --color-genre-noticias: #F2D7D4;
+  --color-genre-telenovela: #C2F4D7;
+  --color-genre-entrevistas: #EBCFF7;
+  --color-genre-rol: #EFEFC8;
+  --color-genre-disparos: #CFEBF7;
+  --color-genre-plataformas: #F4C2D7;
+  --color-genre-puzles: #D7F2D4;
+  --color-genre-estrategia: #CBC2F4;
+  --color-genre-simulacion: #F7E1CF;
+  --color-genre-lucha: #C8EFE5;
+  --color-genre-carreras: #F7CFF5;
+  --color-genre-deportes: #E3F4C2;
+  --color-genre-arcade: #D4DFF2;
+  --color-genre-indie: #F4C2C6;
+  --color-genre-novela-visual: #CFF7D8;
+  --color-genre-cartas: #DBC8EF;
+  --color-genre-aventura-grafica: #F7EFCF;
+  --color-genre-moba: #C2F0F4;
+  --color-genre-preguntas: #F2D4E7;
+  --color-genre-pinball: #D3F4C2;
+
+  /* ---------- Tipografía (variables las define next/font) ---------- */
+  --font-display: var(--font-fredoka), "Nunito", system-ui, sans-serif;
+  --font-sans: var(--font-nunito), "Segoe UI", system-ui, sans-serif;
+  --font-accent: var(--font-dm-serif), Georgia, serif;
+
+  /* ---------- Radios ---------- */
+  --radius-chip: 16px;     /* chips de 30–40 px de alto usan la mitad de su alto */
+  --radius-input: 20px;
+  --radius-poster: 20px;   /* pósters y fotos dentro de tarjetas: 16–20 */
+  --radius-card: 28px;     /* tarjetas y secciones */
+  --radius-panel: 36px;    /* paneles laterales, barra lateral (34), cabeceras curvas */
+  --radius-dialog: 40px;
+
+  /* ---------- Sombras (siempre teñidas de navy, nunca negras) ---------- */
+  --shadow-card: 0 10px 26px rgb(30 58 110 / 0.08);
+  --shadow-float: 0 8px 22px rgb(30 58 110 / 0.10);
+  --shadow-nav: 0 12px 30px rgb(30 58 110 / 0.14);
+  --shadow-polaroid: 0 14px 30px rgb(30 58 110 / 0.12);
+  --shadow-dialog: 0 30px 70px rgb(30 58 110 / 0.28);
+  --shadow-primary: 0 10px 22px rgb(246 169 52 / 0.40);
+
+  /* ---------- Movimiento ---------- */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+}
+
+:root {
+  color-scheme: light;
+  --overlay: rgb(30 58 110 / 0.40); /* fondo detrás de diálogos */
+}
+
+html { background: var(--color-sky); color: var(--color-navy); }
+body { font-family: var(--font-sans); font-size: 16px; font-weight: 600; -webkit-font-smoothing: antialiased; }
+
+/* Foco visible en TODO lo interactivo */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--color-royal);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

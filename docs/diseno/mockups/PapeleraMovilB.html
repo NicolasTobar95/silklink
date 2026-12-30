@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Papelera · móvil</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button{font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E; display: flex; flex-direction: column">
+  <header style="flex-shrink: 0; display: flex; align-items: center; gap: 12px; padding: 14px 14px 6px">
+    <a href="MasMovilB.dc.html" aria-label="Volver" style="width: 52px; height: 52px; border-radius: 26px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(30,58,110,0.08)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+    <h1 style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 26px; font-weight: 600">Papelera</h1>
+  </header>
+  <div style="flex-grow: 1; overflow: hidden; display: flex; flex-direction: column; gap: 12px; padding: 10px 14px 20px">
+    <div style="display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: #D7F0E6; border-radius: 26px">
+      <svg width="58" height="42" viewBox="0 0 120 86" aria-hidden="true" style="flex-shrink: 0">
+        <circle cx="26" cy="62" r="14" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <circle cx="46" cy="60" r="17" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <circle cx="68" cy="56" r="19" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <circle cx="91" cy="42" r="23" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <ellipse cx="83" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/><ellipse cx="99" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/>
+        <circle cx="77" cy="49" r="4" fill="#F7A9B8"/><circle cx="105" cy="49" r="4" fill="#F7A9B8"/>
+        <path d="M86 50 Q91 55 96 50" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+      <span style="font-size: 15px; font-weight: 700; line-height: 1.4; color: #1F5E48">Aquí nada se pierde. Puedes restaurar cualquier cosa cuando quieras.</span>
+    </div>
+    <div style="display: flex; gap: 8px; overflow: hidden">
+      <sc-for list="{{filters}}" as="f" hint-placeholder-count="5">
+        <button type="button" aria-pressed="{{f.on}}" style="height: 40px; padding: 0 14px; flex-shrink: 0; border: none; border-radius: 20px; background: {{f.bg}}; color: {{f.color}}; font-size: 14px; font-weight: 800; cursor: pointer">{{f.label}}</button>
+      </sc-for>
+    </div>
+    <sc-for list="{{items}}" as="it" hint-placeholder-count="5">
+      <div style="display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 8px; background: #FFFFFF; border-radius: 26px">
+        <div style="width: 56px; height: 56px; border-radius: 18px; background: {{it.bg}}; flex-shrink: 0; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1E3A6E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{it.icon}}"/></svg></div>
+        <div style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1; min-width: 0">
+          <span style="font-size: 15px; font-weight: 800">{{it.title}}</span>
+          <span style="font-size: 13px; font-weight: 700; color: #4A5F86">{{it.meta}}</span>
+        </div>
+        <button type="button" style="height: 44px; padding: 0 14px; border: none; border-radius: 22px; background: #FDF1CF; font-size: 14px; font-weight: 800; color: #1E3A6E; cursor: pointer">Restaurar</button>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var filters = ['Todo', 'Recuerdos', 'Fotos', 'Hilos', 'Catálogo', 'Planes'].map(function (l) {
+      var on = l === 'Todo';
+      return { label: l, on: on ? 'true' : 'false', bg: on ? '#1E3A6E' : '#FFFFFF', color: on ? '#FFFFFF' : '#1E3A6E' };
+    });
+    var I = {
+      mem: 'M5.5 4.5h13a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2zM3.5 15l5-5 4 4 3-3 5 5',
+      photo: 'M3.5 7a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2zM9 10.5a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3zM20.5 15l-5-5-8 8',
+      thread: 'M5 18C9 4 15 22 19 6',
+      cat: 'M6 3.5h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-12a2 2 0 0 1 2-2z',
+      plan: 'M6 5h12a2.5 2.5 0 0 1 2.5 2.5v10A2.5 2.5 0 0 1 18 20H6a2.5 2.5 0 0 1-2.5-2.5v-10A2.5 2.5 0 0 1 6 5zM3.5 10h17'
+    };
+    var items = [
+      { title: 'Recuerdo · Asado en Maitencillo', meta: 'Lo borró Vera · hace 2 días', bg: '#F9D9E3', icon: I.mem },
+      { title: 'Foto de Viaje a Pucón', meta: 'La borró Noa · hace 5 días', bg: '#DCEBFA', icon: I.photo },
+      { title: 'Hilo: Primer depto ↔ Cumple de Vera', meta: 'Lo borró Vera · 12 sep', bg: '#FDF1CF', icon: I.thread },
+      { title: 'Peli · Oppenheimer', meta: 'La quitó Noa · 2 sep', bg: '#E2D6F2', icon: I.cat },
+      { title: 'Plan · Feria costumbrista', meta: 'Lo borró Vera · 28 ago', bg: '#D7F0E6', icon: I.plan }
+    ];
+    return { filters: filters, items: items };
+  }
+}
+</script>
+</body>
+</html>

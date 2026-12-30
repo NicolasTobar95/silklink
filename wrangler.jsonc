@@ -1,0 +1,34 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "silklink",
+  "main": "worker/src/index.ts",
+  "compatibility_date": "2026-10-01",
+  // Better Auth usa AsyncLocalStorage
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    // cualquier ruta desconocida → index.html (la SPA decide)
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/ws/*", "/internal/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "silklink-dev", "database_id": "local", "migrations_dir": "worker/migrations" }
+  ],
+  "r2_buckets": [{ "binding": "BUCKET", "bucket_name": "silklink-dev" }],
+  "durable_objects": { "bindings": [{ "name": "GROUP_ROOM", "class_name": "GroupRoom" }] },
+  // DO con SQLite: disponible en el plan gratis
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GroupRoom"] }],
+  // Cada push corre en su propia invocación (T-23)
+  "services": [{ "binding": "SELF", "service": "silklink" }],
+  "send_email": [{ "name": "EMAIL" }],
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "vars": {
+    "ENVIRONMENT": "development",
+    "APP_URL": "http://localhost:5173",
+    "EMAIL_FROM": "SilkLink <hola@silklink.test>",
+    "ADMIN_EMAILS": "",
+    // "1": TMDB e IGDB responden con tests/fixtures/catalogo.ts, sin cuentas ni conexión (solo en desarrollo).
+    // Déjalo en "" y agrega tus claves en .dev.vars para usar las APIs reales.
+    "EXTERNO_SIMULADO": "1"
+  },
+  "observability": { "enabled": true }
+}

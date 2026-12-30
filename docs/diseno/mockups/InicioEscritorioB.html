@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>B · Inicio sin grupos · escritorio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EAF2FC}
+a{color:#2F6BB5}a:hover{color:#1E3A6E}
+button,input{font-family:inherit}
+</style>
+</helmet>
+<div style="height: 100vh; min-height: 680px; position: relative; overflow: hidden; background: #EAF2FC; font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; color: #1E3A6E; display: flex; flex-direction: column">
+  <div aria-hidden="true" style="position: absolute; right: -120px; top: -80px; width: 460px; height: 400px; border-radius: 58% 42% 50% 50% / 48% 56% 44% 52%; background: #F9D9E3"></div>
+  <div aria-hidden="true" style="position: absolute; left: -140px; bottom: -120px; width: 440px; height: 380px; border-radius: 46% 54% 60% 40% / 52% 44% 56% 48%; background: #FDF1CF"></div>
+
+  <header style="position: relative; display: flex; align-items: center; justify-content: space-between; padding: 24px 40px">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <svg width="36" height="36" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M6 20 C 10 4, 18 26, 22 8" stroke="#1E3A6E" stroke-width="2.4" stroke-linecap="round"/><circle cx="6" cy="20" r="4" fill="#F6A934"/><circle cx="22" cy="8" r="4" fill="#F07B7B"/></svg>
+      <span style="font-family: 'Fredoka', sans-serif; font-size: 26px; font-weight: 600">SilkLink</span>
+    </div>
+    <a href="AjustesCuentaEscritorioB.dc.html" style="height: 52px; display: flex; align-items: center; gap: 10px; padding: 0 18px 0 6px; border-radius: 26px; background: #FFFFFF; text-decoration: none; color: #1E3A6E; font-weight: 800; box-shadow: 0 6px 16px rgba(30,58,110,0.08)">
+      <span style="width: 40px; height: 40px; border-radius: 50%; background: #2F6BB5; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; display: flex; align-items: center; justify-content: center">N</span>
+      Noa
+    </a>
+  </header>
+
+  <main style="position: relative; flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px; padding: 0 24px 48px">
+    <div style="display: flex; align-items: center; gap: 22px">
+      <svg width="130" height="92" viewBox="0 0 120 86" aria-label="Seda saludando">
+        <circle cx="26" cy="62" r="14" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <circle cx="46" cy="60" r="17" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <circle cx="68" cy="56" r="19" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <path d="M84 22 Q80 10 74 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+        <path d="M98 22 Q102 10 108 8" fill="none" stroke="#1E3A6E" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="74" cy="8" r="4.5" fill="#F6A934"/><circle cx="108" cy="8" r="4.5" fill="#F6A934"/>
+        <circle cx="91" cy="42" r="23" fill="#FFFDF7" stroke="#1E3A6E" stroke-width="3"/>
+        <ellipse cx="83" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/><ellipse cx="99" cy="40" rx="3.2" ry="4" fill="#1E3A6E"/>
+        <circle cx="77" cy="49" r="4" fill="#F7A9B8"/><circle cx="105" cy="49" r="4" fill="#F7A9B8"/>
+        <path d="M86 50 Q91 55 96 50" fill="none" stroke="#1E3A6E" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <h1 style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 50px; font-weight: 600; line-height: 1.05">Hola, <span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: #C8443F">Noa</span></h1>
+        <p style="margin: 0; font-size: 19px; font-weight: 600; color: #33497A">Arma tu primer espacio compartido o súmate a uno.</p>
+      </div>
+    </div>
+
+    <div style="width: 100%; max-width: 940px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 24px">
+      <section aria-labelledby="crear-d" style="display: flex; flex-direction: column; gap: 16px; padding: 28px; background: #F9D9E3; border-radius: 36px">
+        <h2 id="crear-d" style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 26px; font-weight: 600">Crear un grupo</h2>
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <label for="d-nombre" style="font-size: 15px; font-weight: 800">Nombre</label>
+          <input id="d-nombre" type="text" value="Noa &amp; Vera" style="height: 56px; padding: 0 18px; border: none; border-radius: 20px; background: #FFFFFF; font-size: 16px; font-weight: 600; color: #1E3A6E">
+        </div>
+        <fieldset style="margin: 0; padding: 0; border: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+          <legend style="font-size: 15px; font-weight: 800; margin-bottom: 6px">¿Para quiénes?</legend>
+          <label style="display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border-radius: 22px; background: #FFFFFF; box-shadow: 0 0 0 3px #2F6BB5; cursor: pointer">
+            <span style="display: flex; align-items: center; gap: 8px; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600"><input type="radio" name="tipo-d" checked style="accent-color: #2F6BB5; width: 18px; height: 18px; margin: 0">Pareja</span>
+            <span style="font-size: 14px; font-weight: 600; color: #4A5F86">Solo ustedes dos</span>
+          </label>
+          <label style="display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border-radius: 22px; background: #FFFFFF; cursor: pointer">
+            <span style="display: flex; align-items: center; gap: 8px; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600"><input type="radio" name="tipo-d" style="accent-color: #2F6BB5; width: 18px; height: 18px; margin: 0">Grupo</span>
+            <span style="font-size: 14px; font-weight: 600; color: #4A5F86">Amigos o familia, hasta 20</span>
+          </label>
+        </fieldset>
+        <a href="MapaEscritorioB.dc.html" style="height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 29px; background: #F6A934; color: #1E3A6E; text-decoration: none; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600; box-shadow: 0 10px 22px rgba(246,169,52,0.40)">Crear y obtener invitación</a>
+      </section>
+
+      <section aria-labelledby="codigo-d" style="display: flex; flex-direction: column; gap: 16px; padding: 28px; background: #FFFFFF; border-radius: 36px; box-shadow: 0 12px 30px rgba(30,58,110,0.08)">
+        <h2 id="codigo-d" style="margin: 0; font-family: 'Fredoka', sans-serif; font-size: 26px; font-weight: 600">Tengo un código</h2>
+        <p style="margin: 0; font-size: 16px; line-height: 1.5; font-weight: 600; color: #33497A">Si te mandaron un link, ábrelo y entras directo. Si te pasaron el código, escríbelo aquí.</p>
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <label for="d-codigo" style="font-size: 15px; font-weight: 800">Código de invitación</label>
+          <input id="d-codigo" type="text" value="K7MQ-3XPA" maxlength="9" style="height: 64px; padding: 0 20px; border: none; border-radius: 22px; background: #EAF2FC; font-family: 'Fredoka', sans-serif; font-size: 28px; font-weight: 600; letter-spacing: 0.16em; color: #1E3A6E">
+        </div>
+        <button type="button" style="margin-top: auto; height: 58px; border: none; border-radius: 29px; background: #2F6BB5; color: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 18px; font-weight: 600; cursor: pointer">Unirme</button>
+      </section>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
