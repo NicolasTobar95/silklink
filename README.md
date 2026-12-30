@@ -26,11 +26,15 @@ Lo que cambia una persona aparece al momento en la pantalla de las demás. Cada 
 |---|---|
 | ![Mapa de recuerdos unidos con hilos](docs/capturas/mapa.webp) | ![Catálogo de películas, series y juegos](docs/capturas/catalogo.webp) |
 
-| Planes con recordatorios | En el celular |
+| Juegos con su calificación | Planes con recordatorios |
 |---|---|
-| ![Planes con recordatorios](docs/capturas/planes.webp) | <img src="docs/capturas/celular.webp" alt="El mapa de recuerdos en un celular" width="220"> |
+| ![Juegos de la lista, con su promedio en estrellas](docs/capturas/juegos.webp) | ![Planes con recordatorios](docs/capturas/planes.webp) |
 
-Todos los datos son inventados.
+| El mapa en el celular | El catálogo en el celular |
+|---|---|
+| <img src="docs/capturas/celular.webp" alt="El mapa de recuerdos en un celular" width="240"> | <img src="docs/capturas/celular-catalogo.webp" alt="El catálogo en un celular" width="240"> |
+
+Las personas y los recuerdos son inventados, con fotos de uso libre. Los pósters y portadas pertenecen a sus dueños y se muestran solo como ejemplo. La demo local trae datos parecidos, sin estas imágenes.
 
 ## Cómo está hecho
 
