@@ -22,17 +22,17 @@ SilkLink reúne en un solo lugar lo que una pareja o un grupo de amigos (hasta 2
 
 Lo que cambia una persona aparece al momento en la pantalla de las demás. Cada una tiene también una biblioteca privada que el grupo no ve, y lo que se borra va a una papelera desde la que se puede restaurar.
 
-| Mapa de recuerdos | Catálogo compartido |
+| Películas del grupo | Juegos del grupo |
 |---|---|
-| ![Mapa de recuerdos unidos con hilos](docs/capturas/mapa.webp) | ![Catálogo de películas, series y juegos](docs/capturas/catalogo.webp) |
+| ![Películas de la lista, con sus pósters y promedios](docs/capturas/catalogo.webp) | ![Juegos de la lista, con sus portadas y promedios](docs/capturas/juegos.webp) |
 
-| Juegos con su calificación | Planes con recordatorios |
+| Crear un recuerdo con foto | Planes con recordatorios |
 |---|---|
-| ![Juegos de la lista, con su promedio en estrellas](docs/capturas/juegos.webp) | ![Planes con recordatorios](docs/capturas/planes.webp) |
+| ![Formulario para crear un recuerdo](docs/capturas/nuevo-recuerdo.webp) | ![Planes con recordatorios](docs/capturas/planes.webp) |
 
-| El mapa en el celular | El catálogo en el celular |
+| La lista en el celular | Calificar una película |
 |---|---|
-| <img src="docs/capturas/celular.webp" alt="El mapa de recuerdos en un celular" width="240"> | <img src="docs/capturas/celular-catalogo.webp" alt="El catálogo en un celular" width="240"> |
+| <img src="docs/capturas/celular-catalogo.webp" alt="La lista de películas en un celular" width="240"> | <img src="docs/capturas/celular-ficha.webp" alt="Ficha de una película con la nota en estrellas y el promedio del grupo" width="240"> |
 
 Las personas y los recuerdos son inventados, con fotos de uso libre. Los pósters y portadas pertenecen a sus dueños y se muestran solo como ejemplo. La demo local trae datos parecidos, sin estas imágenes.
 
