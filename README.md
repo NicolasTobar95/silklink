@@ -12,25 +12,15 @@ App instalable para que una pareja o un grupo pequeño guarde sus recuerdos, su 
 
 > **In short:** an installable web app where couples and small groups share a live map of memories, a movie and game list, and plans with reminders. React 19 on the front, a single Cloudflare Worker on the back, designed to run entirely on the free plan. The docs are in Spanish.
 
-## En un minuto
-
-- **Qué es:** un proyecto propio que abarca reglas del producto, diseño, app, servidor, base de datos y pruebas.
-- **El problema:** varias personas cambian lo mismo a la vez, y cada una solo debe ver lo que le corresponde.
-- **La parte más interesante:** los avisos en vivo dicen qué cambió, pero no llevan los datos. Cada persona los vuelve a pedir con sus propios permisos.
-- **La calidad:** 365 pruebas automáticas, más recorridos completos en el navegador.
-- **Tecnologías:** React 19, TypeScript, TanStack Query, Hono, Better Auth, Cloudflare (Workers, D1, R2 y Durable Objects), Drizzle, Vitest y Playwright.
-
-Si vas a mirar un solo archivo, que sea [`guards.ts`](worker/src/data/guards.ts): todos los permisos de la app pasan por ahí.
-
 ## Qué hace
 
-| Función | Detalle |
-|---|---|
-| **Mapa de recuerdos** | Tarjetas con fotos que se arrastran y se unen con hilos |
-| **Catálogo compartido** | Lista del grupo con estados, notas en estrellas, filtros y etiquetas; cada persona tiene además su biblioteca privada |
-| **Planes** | Fecha, hora y recordatorios; un plan cumplido se convierte en recuerdo |
-| **Cambios en vivo** | Lo que hace una persona aparece en la pantalla de las demás, incluido el arrastre en el mapa |
-| **Nada se pierde** | Lo borrado va a una papelera y se puede restaurar; la actividad queda registrada |
+SilkLink reúne en un solo lugar lo que una pareja o un grupo de amigos (hasta 20 personas) suele tener repartido entre chats, fotos y listas sueltas:
+
+- **Películas, series, anime y juegos.** Se buscan por nombre y se agregan a la lista del grupo con su póster y sus datos. Cada persona los califica con estrellas, y la app muestra la nota de cada una y el promedio del grupo. La lista se organiza en pendiente, en curso y terminado, con filtros y etiquetas.
+- **Recuerdos.** Son tarjetas con fotos sobre un mapa libre, que se mueven y se unen con hilos.
+- **Planes.** Tienen fecha, hora y recordatorios. Cuando un plan se cumple, se puede convertir en recuerdo.
+
+Lo que cambia una persona aparece al momento en la pantalla de las demás. Cada una tiene también una biblioteca privada que el grupo no ve, y lo que se borra va a una papelera desde la que se puede restaurar.
 
 | Mapa de recuerdos | Catálogo compartido |
 |---|---|
@@ -42,7 +32,11 @@ Si vas a mirar un solo archivo, que sea [`guards.ts`](worker/src/data/guards.ts)
 
 Todos los datos son inventados.
 
-## Cómo está armado
+## Cómo está hecho
+
+Es un proyecto propio que abarca las reglas del producto, el diseño, la app, el servidor, la base de datos y las pruebas.
+
+**Tecnologías:** React 19, TypeScript, TanStack Query, Hono, Better Auth, Cloudflare (Workers, D1, R2 y Durable Objects), Drizzle, Vitest y Playwright.
 
 ```mermaid
 flowchart LR
@@ -59,6 +53,8 @@ flowchart LR
 Todo el servidor es un solo Worker. Las peticiones pasan siempre por las mismas capas: **ruta → servicio → datos → base**.
 
 ## Decisiones que vale la pena mirar
+
+Para empezar por un solo archivo, [`guards.ts`](worker/src/data/guards.ts) reúne los permisos de la app: decide quién puede ver y cambiar cada cosa.
 
 | Problema | Solución | Código |
 |---|---|---|
